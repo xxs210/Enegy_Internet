@@ -1,0 +1,104 @@
+{
+  "methods": [
+    {
+      "name": "K-means",
+      "lcc": 6251355.714600386,
+      "weighted_ler": 0.003482151817974985,
+      "per_day_ler": {
+        "0": 0.012618807046790081,
+        "1": 0.0,
+        "2": 0.0
+      },
+      "e_cap": {
+        "LFP_Battery": 3061.8247097065946,
+        "VRB_Battery": 183.86923455957884,
+        "H2_FuelCell": 30.205488445241116,
+        "Supercapacitor": 1.6766167077610774,
+        "Flywheel": 1.09864323971231
+      },
+      "p_cap": {
+        "LFP_Battery": 302.9513449218475,
+        "VRB_Battery": 36.77384691191577,
+        "H2_FuelCell": 3.0205488445241118,
+        "Supercapacitor": 13.847856836486063,
+        "Flywheel": 5.49321619856155
+      },
+      "cost_breakdown": {
+        "investment": 3734963.693330266,
+        "om": 26152.45128031252,
+        "replacement": 2883886.8294971823,
+        "residual": 399177.7137914226,
+        "running": 5530.454284047376
+      },
+      "num_typical_days": 3,
+      "total_time": 1066.849643945694
+    },
+    {
+      "name": "Hierarchical",
+      "lcc": 4871237.2215452185,
+      "weighted_ler": 0.009622192488775492,
+      "per_day_ler": {
+        "0": 0.0324851797697976,
+        "1": 0.0,
+        "2": 0.0
+      },
+      "e_cap": {
+        "LFP_Battery": 3068.746332022956,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 0.46080522016629344,
+        "Supercapacitor": 0.8910221208130576,
+        "Flywheel": 6.560092894438615
+      },
+      "p_cap": {
+        "LFP_Battery": 141.79159659677387,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 0.04608052201662935,
+        "Supercapacitor": 8.910221208130576,
+        "Flywheel": 32.80046447219307
+      },
+      "cost_breakdown": {
+        "investment": 2842985.016145164,
+        "om": 22469.808523174015,
+        "replacement": 2269848.530528395,
+        "residual": 279348.2970545012,
+        "running": 15282.16340298676
+      },
+      "num_typical_days": 3,
+      "total_time": 1307.6201186180115
+    },
+    {
+      "name": "DBSCAN",
+      "lcc": 3255259.4589035534,
+      "weighted_ler": 0.009944491582227566,
+      "per_day_ler": {
+        "0": 0.5783333056685818,
+        "1": 0.4309823126777512,
+        "2": 0.24037549048693108,
+        "3": 0.0
+      },
+      "e_cap": {
+        "LFP_Battery": 2119.704231771557,
+        "VRB_Battery": 4.643513842870121,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 0.0,
+        "Flywheel": 0.1704289393394733
+      },
+      "p_cap": {
+        "LFP_Battery": 147.69763992313958,
+        "VRB_Battery": 0.9287027685740242,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 0.0,
+        "Flywheel": 0.8521446966973666
+      },
+      "cost_breakdown": {
+        "investment": 1898129.61697962,
+        "om": 15542.880325295446,
+        "replacement": 1516425.1632452963,
+        "residual": 190695.0061706212,
+        "running": 15856.804523963108
+      },
+      "num_typical_days": 4,
+      "total_time": 2597.1487259864807
+    }
+  ]
+}

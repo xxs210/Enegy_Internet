@@ -1,0 +1,11 @@
+Algorithm: DE
+Method: Hierarchical
+LCC: 5,572,773.61
+LER: 0.0000%
+Grid: 257.3kW
+  LFP: E=1810.4kWh, P=497.4kW, Life=10.0yr, Repl=2
+  VRB: E=24.2kWh, P=472.3kW, Life=15.0yr, Repl=1
+  SC: E=8.2kWh, P=173.0kW, Life=20.0yr, Repl=0
+  FW: E=19.7kWh, P=30.2kW, Life=20.0yr, Repl=0
+
+Total time: 1383.2s

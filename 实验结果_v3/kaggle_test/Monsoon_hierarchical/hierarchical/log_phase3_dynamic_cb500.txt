@@ -1,0 +1,15 @@
+Gen   0 | Best LCC: 14,935,259.27 | Avg: 24,332,490.00 | GridMax: 385.0kW | OK | Time: 62.7s
+Gen   1 | Best LCC: 14,935,259.27 | Avg: 20,607,117.75 | GridMax: 385.0kW | OK | Time: 34.9s
+Gen   2 | Best LCC: 11,401,937.16 | Avg: 16,529,962.56 | GridMax: 154.7kW | OK | Time: 28.7s
+Gen   3 | Best LCC: 10,327,508.93 | Avg: 13,527,310.70 | GridMax: 195.7kW | OK | Time: 35.6s
+Gen   4 | Best LCC: 10,327,508.93 | Avg: 11,787,327.15 | GridMax: 195.7kW | OK | Time: 19.1s
+Gen   5 | Best LCC: 5,646,936.49 | Avg: 10,343,500.34 | GridMax: 188.3kW | OK | Time: 18.5s
+Gen   6 | Best LCC: 5,646,936.49 | Avg: 9,271,711.92 | GridMax: 188.3kW | OK | Time: 23.3s
+Gen   7 | Best LCC: 5,646,936.49 | Avg: 8,158,506.87 | GridMax: 188.3kW | OK | Time: 23.2s
+Gen   8 | Best LCC: 5,646,936.49 | Avg: 6,069,303.61 | GridMax: 188.3kW | OK | Time: 8.8s
+Gen   9 | Best LCC: 5,235,901.73 | Avg: 5,652,085.32 | GridMax: 188.3kW | OK | Time: 13.3s
+Gen  10 | Best LCC: 5,051,000.70 | Avg: 5,475,052.64 | GridMax: 187.8kW | OK | Time: 10.6s
+Gen  11 | Best LCC: 3,931,258.86 | Avg: 5,273,090.66 | GridMax: 187.7kW | OK | Time: 7.7s
+Gen  12 | Best LCC: 3,931,258.86 | Avg: 4,957,681.49 | GridMax: 187.7kW | OK | Time: 19.7s
+Gen  13 | Best LCC: 3,931,258.86 | Avg: 4,513,738.97 | GridMax: 187.7kW | OK | Time: 16.5s
+Gen  14 | Best LCC: 3,087,388.15 | Avg: 4,211,143.06 | GridMax: 187.9kW | OK | Time: 13.6s

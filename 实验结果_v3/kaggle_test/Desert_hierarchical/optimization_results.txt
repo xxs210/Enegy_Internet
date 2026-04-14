@@ -1,0 +1,16 @@
+Region: Desert
+PV Profile: high_irradiance
+Method: hierarchical
+LCC: 1,415,914.46
+LER: 0.0000%
+Grid: 393.2kW
+Time: 402.8s (6.7min)
+
+ESS                    E(kWh)        P(kW)
+------------------------------------------
+LFP_Battery             69.83        34.92
+VRB_Battery            112.90        22.58
+H2_FuelCell              0.00        71.39
+Supercapacitor           0.53         5.32
+Flywheel                 0.00        34.16
+Grid                                393.16

@@ -1,0 +1,350 @@
+{
+  "phase": "2_carbon_constraint_cb",
+  "scenarios": [
+    {
+      "carbon_budget_daily": 800,
+      "method": "K-means",
+      "lcc": 6126037.317764275,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 3144.720421155218,
+        "VRB_Battery": 21.115105956161685,
+        "H2_FuelCell": 185.13893749241566,
+        "Supercapacitor": 4.948437703624031,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 354.6432172334984,
+        "VRB_Battery": 4.223021191232337,
+        "H2_FuelCell": 18.513893749241568,
+        "Supercapacitor": 0.0,
+        "Flywheel": 90.96982090642348
+      },
+      "p_grid_max": 278.5862732444478,
+      "cost_breakdown": {
+        "investment": 4417920.217626608,
+        "om": 230040.37263748446,
+        "replacement": 3144713.7021311745,
+        "residual": 366264.6569804076,
+        "running_daily": -178.13319419871019,
+        "running_lifetime": -1300372.3176505843,
+        "grid_annual_buy_kwh": 1889.7129010340277,
+        "grid_annual_sell_kwh": 232737.70594885017,
+        "annual_carbon_tons": 1.4834246273117118
+      },
+      "per_day_carbon": {
+        "0": 14.72798109307845,
+        "1": 0.0,
+        "2": 0.0
+      },
+      "total_time": 775.4169163703918
+    },
+    {
+      "carbon_budget_daily": 800,
+      "method": "Hierarchical",
+      "lcc": 4088810.376297127,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 710.5882895663628,
+        "VRB_Battery": 173.67408530842786,
+        "H2_FuelCell": 29.583934952240377,
+        "Supercapacitor": 0.0,
+        "Flywheel": 0.7989796488597953
+      },
+      "p_cap": {
+        "LFP_Battery": 194.73392489379916,
+        "VRB_Battery": 34.734817061685575,
+        "H2_FuelCell": 2.958393495224038,
+        "Supercapacitor": 71.69687674320399,
+        "Flywheel": 3.9948982442989767
+      },
+      "p_grid_max": 151.68938543095092,
+      "cost_breakdown": {
+        "investment": 1851349.9582225305,
+        "om": 208808.58233653096,
+        "replacement": 1294953.8350849452,
+        "residual": 188964.20777871585,
+        "running_daily": 126.39208334682688,
+        "running_lifetime": 922662.2084318362,
+        "grid_annual_buy_kwh": 171560.8136051973,
+        "grid_annual_sell_kwh": 93009.44688210326,
+        "annual_carbon_tons": 134.6752386800799
+      },
+      "per_day_carbon": {
+        "0": 641.3089736061439,
+        "1": 270.3492626374346,
+        "2": 254.2994122933437
+      },
+      "total_time": 789.9500753879547
+    },
+    {
+      "carbon_budget_daily": 800,
+      "method": "DBSCAN",
+      "lcc": 6026627.054344483,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 2172.7658796248875,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 189.16650677619708,
+        "Supercapacitor": 0.901752044069843,
+        "Flywheel": 25.09325162871165
+      },
+      "p_cap": {
+        "LFP_Battery": 483.85146861165674,
+        "VRB_Battery": 94.56792567685733,
+        "H2_FuelCell": 18.91665067761971,
+        "Supercapacitor": 9.01752044069843,
+        "Flywheel": 125.46625814355824
+      },
+      "p_grid_max": 188.28141546503593,
+      "cost_breakdown": {
+        "investment": 3925300.4584988267,
+        "om": 222952.24055044333,
+        "replacement": 2782023.24807992,
+        "residual": 321978.56466921244,
+        "running_daily": -79.68086686513624,
+        "running_lifetime": -581670.3281154946,
+        "grid_annual_buy_kwh": 47645.52093186421,
+        "grid_annual_sell_kwh": 168554.37149434726,
+        "annual_carbon_tons": 37.4017339315134
+      },
+      "per_day_carbon": {
+        "0": 763.4670261986182,
+        "1": 538.9498964465309,
+        "2": 250.76511869280858,
+        "3": 92.31476590913854
+      },
+      "total_time": 982.974568605423
+    },
+    {
+      "carbon_budget_daily": 500,
+      "method": "K-means",
+      "lcc": 3761450.782618979,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 1440.3759364344244,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 58.07065514844385,
+        "Supercapacitor": 2.0400060060425647,
+        "Flywheel": 3.1157000380817146
+      },
+      "p_cap": {
+        "LFP_Battery": 220.6347896022957,
+        "VRB_Battery": 5.300251819483729,
+        "H2_FuelCell": 5.8070655148443855,
+        "Supercapacitor": 20.400060060425645,
+        "Flywheel": 15.578500190408572
+      },
+      "p_grid_max": 357.7523899863869,
+      "cost_breakdown": {
+        "investment": 2061635.7337374482,
+        "om": 212664.51388108954,
+        "replacement": 1360923.5506474918,
+        "residual": 156378.7260168419,
+        "running_daily": 38.71311100956037,
+        "running_lifetime": 282605.71036979073,
+        "grid_annual_buy_kwh": 151466.6905986085,
+        "grid_annual_sell_kwh": 162082.78603240944,
+        "annual_carbon_tons": 118.90135211990768
+      },
+      "per_day_carbon": {
+        "0": 500.0000000000001,
+        "1": 268.38238153551805,
+        "2": 248.6625714104694
+      },
+      "total_time": 614.1333556175232
+    },
+    {
+      "carbon_budget_daily": 500,
+      "method": "Hierarchical",
+      "lcc": 12111697.02032008,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 175.8111672034383,
+        "VRB_Battery": 388.15948874434423,
+        "H2_FuelCell": 36.778710146046876,
+        "Supercapacitor": 133.7656868982521,
+        "Flywheel": 359.32931570133957
+      },
+      "p_cap": {
+        "LFP_Battery": 87.90558360171914,
+        "VRB_Battery": 77.63189774886885,
+        "H2_FuelCell": 3.677871014604688,
+        "Supercapacitor": 124.6719025314035,
+        "Flywheel": 63.30526671689124
+      },
+      "p_grid_max": 119.14895549036166,
+      "cost_breakdown": {
+        "investment": 6694990.882390204,
+        "om": 211404.32173838164,
+        "replacement": 5088661.734042726,
+        "residual": 542175.5010319945,
+        "running_daily": 90.24871002476195,
+        "running_lifetime": 658815.5831807621,
+        "grid_annual_buy_kwh": 135928.0025735816,
+        "grid_annual_sell_kwh": 105263.70025800356,
+        "annual_carbon_tons": 106.70348202026153
+      },
+      "per_day_carbon": {
+        "0": 500.0000000000001,
+        "1": 253.65285072040894,
+        "2": 204.76526489778306
+      },
+      "total_time": 712.3344464302063
+    },
+    {
+      "carbon_budget_daily": 500,
+      "method": "DBSCAN",
+      "lcc": 6768375.984622499,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 2976.83610329295,
+        "VRB_Battery": 75.87057515926776,
+        "H2_FuelCell": 158.7142492845,
+        "Supercapacitor": 0.0,
+        "Flywheel": 14.990221978909311
+      },
+      "p_cap": {
+        "LFP_Battery": 462.6149438332254,
+        "VRB_Battery": 15.174115031853553,
+        "H2_FuelCell": 15.87142492845,
+        "Supercapacitor": 166.9748696972137,
+        "Flywheel": 74.95110989454656
+      },
+      "p_grid_max": 183.37733234897223,
+      "cost_breakdown": {
+        "investment": 4701824.194917714,
+        "om": 228741.11267069413,
+        "replacement": 3462783.8195850207,
+        "residual": 396144.45458820404,
+        "running_daily": -168.33269698119543,
+        "running_lifetime": -1228828.6879627265,
+        "grid_annual_buy_kwh": 3037.967527976207,
+        "grid_annual_sell_kwh": 221709.6556119792,
+        "annual_carbon_tons": 2.3848045094613224
+      },
+      "per_day_carbon": {
+        "0": 500.0000000000002,
+        "1": 279.32026908882307,
+        "2": 41.74941133758639,
+        "3": 0.0
+      },
+      "total_time": 907.5288324356079
+    },
+    {
+      "carbon_budget_daily": 300,
+      "method": "K-means",
+      "lcc": 7415069.446170463,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 1948.6963588129856,
+        "VRB_Battery": 41.284132084135514,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 100.54661612556541,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 650.2085476678488,
+        "VRB_Battery": 8.256826416827103,
+        "H2_FuelCell": 190.25873903249294,
+        "Supercapacitor": 199.704676663552,
+        "Flywheel": 35.87534235003783
+      },
+      "p_grid_max": 437.3321587552132,
+      "cost_breakdown": {
+        "investment": 4565966.934929419,
+        "om": 215195.2268966215,
+        "replacement": 3377802.362430729,
+        "residual": 287350.7487307762,
+        "running_daily": -62.540319089798714,
+        "running_lifetime": -456544.3293555307,
+        "grid_annual_buy_kwh": 62144.20589823982,
+        "grid_annual_sell_kwh": 170924.37874544153,
+        "annual_carbon_tons": 48.78320163011826
+      },
+      "per_day_carbon": {
+        "0": 299.99999999999994,
+        "1": 110.96953481304965,
+        "2": 22.080167559310514
+      },
+      "total_time": 520.3616104125977
+    },
+    {
+      "carbon_budget_daily": 300,
+      "method": "Hierarchical",
+      "lcc": 5187503.115855114,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 1952.9000552685563,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 70.23728449489263,
+        "Supercapacitor": 0.0,
+        "Flywheel": 87.7810805039326
+      },
+      "p_cap": {
+        "LFP_Battery": 286.76779327315336,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 7.023728449489264,
+        "Supercapacitor": 0.0,
+        "Flywheel": 68.16885024225608
+      },
+      "p_grid_max": 248.7746673263412,
+      "cost_breakdown": {
+        "investment": 3247297.0549359545,
+        "om": 217460.63317520276,
+        "replacement": 2320536.796813464,
+        "residual": 268761.4363235996,
+        "running_daily": -45.07259352683666,
+        "running_lifetime": -329029.93274590763,
+        "grid_annual_buy_kwh": 84808.49009162125,
+        "grid_annual_sell_kwh": 174066.73016326068,
+        "annual_carbon_tons": 66.57466472192267
+      },
+      "per_day_carbon": {
+        "0": 283.9188490013827,
+        "1": 235.19896864951627,
+        "2": 139.32437065425387
+      },
+      "total_time": 724.7822923660278
+    },
+    {
+      "carbon_budget_daily": 300,
+      "method": "DBSCAN",
+      "lcc": 9662570.108673915,
+      "weighted_ler": 0.0,
+      "e_cap": {
+        "LFP_Battery": 3177.45669241867,
+        "VRB_Battery": 608.62898122629,
+        "H2_FuelCell": 7.997429588738337,
+        "Supercapacitor": 66.1062553862544,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 635.8134744176091,
+        "VRB_Battery": 24.324712941242545,
+        "H2_FuelCell": 0.7997429588738337,
+        "Supercapacitor": 99.51512779446037,
+        "Flywheel": 115.78183176728524
+      },
+      "p_grid_max": 457.6311061079508,
+      "cost_breakdown": {
+        "investment": 6926060.774412791,
+        "om": 232614.6109927089,
+        "replacement": 5076096.268424142,
+        "residual": 696743.6136707345,
+        "running_daily": -256.9120454089028,
+        "running_lifetime": -1875457.9314849908,
+        "grid_annual_buy_kwh": 1359.7061177043638,
+        "grid_annual_sell_kwh": 330871.34806364105,
+        "annual_carbon_tons": 1.0673693023979256
+      },
+      "per_day_carbon": {
+        "0": 276.43833502843165,
+        "1": 91.04863027204134,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "total_time": 1032.6360046863556
+    }
+  ]
+}

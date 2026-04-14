@@ -1,0 +1,11 @@
+Algorithm: PSO
+Method: K-means
+LCC: 4,864,216.30
+LER: 0.0000%
+Grid: 380.1kW
+  LFP: E=1352.0kWh, P=585.4kW, Life=10.0yr, Repl=2
+  VRB: E=0.4kWh, P=137.4kW, Life=15.0yr, Repl=1
+  H2-FC: E=31.2kWh, P=796.4kW, Life=20.0yr, Repl=0
+  SC: E=1.0kWh, P=72.7kW, Life=20.0yr, Repl=0
+
+Total time: 1496.4s

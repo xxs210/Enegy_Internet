@@ -1,0 +1,40 @@
+Method: DBSCAN
+Phase: 2 (Carbon Constraint)
+Carbon Budget Daily: None kgCO2
+Carbon Tax Rate: 0.05 yuan/kgCO2
+Emission Factor: 0.785 kgCO2/kWh
+Typical days: 4
+Weights: {0: 0.007957559681697613, 1: 0.007957559681697613, 2: 0.007957559681697613, 3: 0.9761273209549072}
+
+Best LCC: 4,493,387.33
+Weighted LER: 0.0000%
+Grid Max: 320.9 kW
+Annual Carbon: 3.3 tCO2
+
+  TD0: LER=0.0000%, Buy=789.5kWh, Sell=80.2kWh, CO2=619.7kg, W=0.008
+  TD1: LER=0.0000%, Buy=503.5kWh, Sell=80.2kWh, CO2=395.2kg, W=0.008
+  TD2: LER=0.0000%, Buy=165.5kWh, Sell=80.4kWh, CO2=129.9kg, W=0.008
+  TD3: LER=0.0000%, Buy=0.0kWh, Sell=535.1kWh, CO2=0.0kg, W=0.976
+
+Cost breakdown:
+  Investment: 3,228,338
+  O&M: 220,645
+  Replacement: 2,377,200
+  Residual: 289,023
+  Running(daily): -142.98
+  Running(lifetime): -1,043,773
+  Grid Annual Buy: 4,236.1 kWh
+  Grid Annual Sell: 191,363.4 kWh
+  Annual Carbon: 3.3 tCO2
+
+ESS                    E(kWh)        P(kW)   C-rate
+----------------------------------------------------
+LFP                 2749.87       499.25    0.182
+VRB                   35.19         7.04    0.200
+H2-FC                  0.00         0.00    0.000
+SC                    15.66         9.56    0.611
+FW                     0.00        25.81    0.000
+Grid                              320.92
+
+GA params: Pop=20, Gen=20
+Total time: 628.2s (10.5min)

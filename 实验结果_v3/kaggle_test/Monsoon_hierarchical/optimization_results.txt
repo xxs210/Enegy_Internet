@@ -1,0 +1,16 @@
+Region: Monsoon
+PV Profile: variable
+Method: hierarchical
+LCC: 3,087,388.15
+LER: 0.0000%
+Grid: 187.9kW
+Time: 340.4s (5.7min)
+
+ESS                    E(kWh)        P(kW)
+------------------------------------------
+LFP_Battery              7.64         3.82
+VRB_Battery              0.00       178.04
+H2_FuelCell              0.00       236.03
+Supercapacitor          77.05       118.51
+Flywheel                25.90       129.51
+Grid                                187.90

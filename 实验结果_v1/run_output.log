@@ -1,0 +1,80 @@
+============================================================
+  交直流混合微电网系统容量优化配置 - 双层优化求解器
+============================================================
+搜索范围: {'LFP_Battery': {'E_MAX': 6000, 'P_MAX': 800}, 'VRB_Battery': {'E_MAX': 2000, 'P_MAX': 500}, 'H2_FuelCell': {'E_MAX': 3000, 'P_MAX': 800}, 'Supercapacitor': {'E_MAX': 500, 'P_MAX': 200}, 'Flywheel': {'E_MAX': 1000, 'P_MAX': 400}}
+种群=60, 代数=60
+
+创建新种群...
+Gen   0 | Best LCC: 16,239,085.42 | Avg: 48,678,255.90 | OK | Time: 68.6s
+Gen   1 | Best LCC: 16,239,085.42 | Avg: 46,733,788.64 | OK | Time: 44.5s
+Gen   2 | Best LCC: 15,759,560.17 | Avg: 36,917,248.64 | OK | Time: 52.7s
+Gen   3 | Best LCC: 14,497,764.32 | Avg: 42,773,640.71 | OK | Time: 50.3s
+Gen   4 | Best LCC: 13,325,025.15 | Avg: 34,204,562.15 | OK | Time: 48.6s
+Gen   5 | Best LCC: 11,935,786.28 | Avg: 35,696,415.67 | OK | Time: 56.0s
+Gen   6 | Best LCC: 10,306,770.73 | Avg: 32,291,628.52 | OK | Time: 45.2s
+Gen   7 | Best LCC: 9,741,691.37 | Avg: 24,191,040.37 | OK | Time: 49.8s
+Gen   8 | Best LCC: 9,741,691.37 | Avg: 22,763,382.78 | OK | Time: 50.5s
+Gen   9 | Best LCC: 8,967,802.09 | Avg: 13,001,291.19 | OK | Time: 47.8s
+Gen  10 | Best LCC: 8,317,410.77 | Avg: 21,918,541.61 | OK | Time: 45.3s
+Gen  11 | Best LCC: 8,317,410.77 | Avg: 18,496,783.06 | OK | Time: 43.5s
+Gen  12 | Best LCC: 8,011,211.90 | Avg: 16,110,857.29 | OK | Time: 51.4s
+Gen  13 | Best LCC: 8,011,211.90 | Avg: 17,810,491.73 | OK | Time: 50.0s
+Gen  14 | Best LCC: 7,063,189.84 | Avg: 22,862,603.67 | OK | Time: 49.6s
+Gen  15 | Best LCC: 7,063,189.84 | Avg: 23,695,861.87 | OK | Time: 46.5s
+Gen  16 | Best LCC: 7,063,189.84 | Avg: 28,168,548.35 | OK | Time: 46.6s
+Gen  17 | Best LCC: 6,338,748.98 | Avg: 22,917,403.41 | OK | Time: 57.4s
+Gen  18 | Best LCC: 6,338,748.98 | Avg: 14,266,841.85 | OK | Time: 40.8s
+Gen  19 | Best LCC: 6,094,394.32 | Avg: 20,500,469.05 | OK | Time: 50.4s
+Gen  20 | Best LCC: 6,072,166.39 | Avg: 25,320,467.87 | OK | Time: 52.3s
+Gen  21 | Best LCC: 5,928,772.70 | Avg: 11,774,899.44 | OK | Time: 45.7s
+Gen  22 | Best LCC: 5,576,022.61 | Avg: 15,010,719.47 | OK | Time: 55.1s
+Gen  23 | Best LCC: 5,576,022.61 | Avg: 14,810,769.95 | OK | Time: 45.9s
+Gen  24 | Best LCC: 5,576,022.61 | Avg: 11,137,570.91 | OK | Time: 50.9s
+Gen  25 | Best LCC: 5,486,907.94 | Avg: 18,330,879.44 | OK | Time: 49.8s
+Gen  26 | Best LCC: 5,380,735.92 | Avg: 13,166,746.27 | OK | Time: 55.1s
+Gen  27 | Best LCC: 5,380,735.92 | Avg: 10,882,754.01 | OK | Time: 53.0s
+Gen  28 | Best LCC: 5,380,735.92 | Avg: 12,494,849.99 | OK | Time: 44.0s
+Gen  29 | Best LCC: 5,380,735.92 | Avg: 14,229,145.18 | OK | Time: 47.4s
+Gen  30 | Best LCC: 5,316,392.60 | Avg: 20,720,820.13 | OK | Time: 44.8s
+Gen  31 | Best LCC: 5,316,392.60 | Avg: 12,549,478.32 | OK | Time: 53.1s
+Gen  32 | Best LCC: 5,303,858.02 | Avg: 14,026,020.57 | OK | Time: 46.3s
+Gen  33 | Best LCC: 5,303,858.02 | Avg: 12,725,502.12 | OK | Time: 52.1s
+Gen  34 | Best LCC: 5,303,858.02 | Avg: 20,580,700.03 | OK | Time: 47.8s
+Gen  35 | Best LCC: 5,271,822.03 | Avg: 20,904,501.42 | OK | Time: 50.9s
+Gen  36 | Best LCC: 5,271,822.03 | Avg: 20,710,794.18 | OK | Time: 46.4s
+Gen  37 | Best LCC: 5,271,822.03 | Avg: 25,899,180.84 | OK | Time: 52.9s
+Gen  38 | Best LCC: 5,260,839.04 | Avg: 13,900,386.47 | OK | Time: 51.0s
+Gen  39 | Best LCC: 5,254,612.53 | Avg: 25,817,073.33 | OK | Time: 45.5s
+Gen  40 | Best LCC: 5,254,612.53 | Avg: 15,691,663.68 | OK | Time: 54.5s
+Gen  41 | Best LCC: 5,254,349.95 | Avg: 12,022,906.25 | OK | Time: 42.0s
+Gen  42 | Best LCC: 5,244,288.18 | Avg: 17,657,095.47 | OK | Time: 47.1s
+Gen  43 | Best LCC: 5,244,288.18 | Avg: 25,960,709.82 | OK | Time: 55.1s
+Gen  44 | Best LCC: 5,244,288.18 | Avg: 22,649,437.70 | OK | Time: 46.0s
+Gen  45 | Best LCC: 5,243,124.72 | Avg: 15,751,264.19 | OK | Time: 46.8s
+Gen  46 | Best LCC: 5,242,546.21 | Avg: 17,100,127.98 | OK | Time: 50.2s
+Gen  47 | Best LCC: 5,242,325.47 | Avg: 10,562,009.90 | OK | Time: 49.2s
+Gen  48 | Best LCC: 5,242,325.47 | Avg: 18,769,531.38 | OK | Time: 48.8s
+Gen  49 | Best LCC: 5,241,672.33 | Avg: 19,643,465.75 | OK | Time: 49.9s
+Gen  50 | Best LCC: 5,240,967.79 | Avg: 8,690,566.45 | OK | Time: 46.1s
+Gen  51 | Best LCC: 5,240,958.09 | Avg: 12,228,654.42 | OK | Time: 54.7s
+Gen  52 | Best LCC: 5,240,519.47 | Avg: 13,955,857.62 | OK | Time: 43.5s
+Gen  53 | Best LCC: 5,240,218.15 | Avg: 12,220,843.84 | OK | Time: 49.9s
+Gen  54 | Best LCC: 5,240,218.15 | Avg: 9,238,171.19 | OK | Time: 50.1s
+Gen  55 | Best LCC: 5,240,218.15 | Avg: 15,497,411.47 | OK | Time: 46.5s
+Gen  56 | Best LCC: 5,240,057.75 | Avg: 12,634,626.62 | OK | Time: 39.4s
+Gen  57 | Best LCC: 5,239,818.38 | Avg: 14,184,110.48 | OK | Time: 54.0s
+Gen  58 | Best LCC: 5,238,600.09 | Avg: 13,938,212.43 | OK | Time: 50.0s
+Gen  59 | Best LCC: 5,238,562.95 | Avg: 17,525,684.00 | OK | Time: 53.2s
+
+总耗时: 2963.0s (49.4min)
+
+最优 LCC: 5,238,562.95
+加权 LER: 0.9990%
+  磷酸铁锂电池: E=3487.34 kWh, P=137.60 kW, C-rate=0.039
+  全钒液流电池: E=6.44 kWh, P=1.29 kW, C-rate=0.200
+  氢燃料电池: E=0.00 kWh, P=0.00 kW, C-rate=0.000
+  超级电容: E=0.00 kWh, P=0.00 kW, C-rate=0.000
+  飞轮储能: E=0.00 kWh, P=0.00 kW, C-rate=0.000
+
+优化结果已保存到 optimization_results.txt
+已删除检查点文件: checkpoint.pkl

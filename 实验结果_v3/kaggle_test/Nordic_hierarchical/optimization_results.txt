@@ -1,0 +1,15 @@
+Region: Nordic
+PV Profile: low_irradiance
+Method: hierarchical
+LCC: 4,248,171.58
+LER: 0.0000%
+Grid: 266.7kW
+Time: 401.9s (6.7min)
+
+ESS                    E(kWh)        P(kW)
+------------------------------------------
+LFP_Battery            982.06       307.93
+VRB_Battery              0.00         1.02
+H2_FuelCell              0.00       251.66
+Supercapacitor          54.92       200.00
+Grid                                266.73

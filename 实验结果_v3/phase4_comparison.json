@@ -1,0 +1,196 @@
+{
+  "phase": "4_algorithm_comparison",
+  "description": "GA vs PSO vs DE with Battery Aging + Carbon Budget + Grid Interaction",
+  "params": {
+    "population_size": 30,
+    "generations": 25,
+    "carbon_budget_daily": 500,
+    "use_dynamic_lifespan": true
+  },
+  "results": [
+    {
+      "algorithm": "GA",
+      "method": "K-means",
+      "e_cap": {
+        "LFP_Battery": 1341.91,
+        "H2_FuelCell": 13.15,
+        "Supercapacitor": 0.89,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 234.0,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 8.92,
+        "Flywheel": 1.02
+      },
+      "lcc": 4280309.41,
+      "ler": 0.0,
+      "grid": 144.33,
+      "time_s": 912.3
+    },
+    {
+      "algorithm": "PSO",
+      "method": "K-means",
+      "e_cap": {
+        "LFP_Battery": 1351.96,
+        "VRB_Battery": 0.39,
+        "H2_FuelCell": 31.23,
+        "Supercapacitor": 1.03
+      },
+      "p_cap": {
+        "LFP_Battery": 585.36,
+        "VRB_Battery": 137.38,
+        "H2_FuelCell": 796.36,
+        "Supercapacitor": 72.74
+      },
+      "lcc": 4864216.3,
+      "ler": 0.0,
+      "grid": 380.07,
+      "time_s": 1498.7
+    },
+    {
+      "algorithm": "DE",
+      "method": "K-means",
+      "e_cap": {
+        "LFP_Battery": 2193.77,
+        "VRB_Battery": 3.67,
+        "H2_FuelCell": 55.42,
+        "Supercapacitor": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 161.29,
+        "VRB_Battery": 500.0,
+        "H2_FuelCell": 29.4,
+        "Supercapacitor": 142.56
+      },
+      "lcc": 5686015.58,
+      "ler": 0.0,
+      "grid": 267.22,
+      "time_s": 1527.7
+    },
+    {
+      "algorithm": "GA",
+      "method": "Hierarchical",
+      "e_cap": {
+        "LFP_Battery": 1235.44,
+        "VRB_Battery": 11.56,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 0.8,
+        "Flywheel": 2.87
+      },
+      "p_cap": {
+        "LFP_Battery": 140.91,
+        "VRB_Battery": 2.31,
+        "H2_FuelCell": 0.41,
+        "Supercapacitor": 8.01,
+        "Flywheel": 14.35
+      },
+      "lcc": 4158548.34,
+      "ler": 0.0,
+      "grid": 275.95,
+      "time_s": 1100.5
+    },
+    {
+      "algorithm": "PSO",
+      "method": "Hierarchical",
+      "e_cap": {
+        "LFP_Battery": 1232.43,
+        "VRB_Battery": 3.6,
+        "Supercapacitor": 2.84,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 151.07,
+        "VRB_Battery": 500.0,
+        "Supercapacitor": 169.74,
+        "Flywheel": 0.77
+      },
+      "lcc": 4129119.32,
+      "ler": 0.0,
+      "grid": 275.19,
+      "time_s": 1389.5
+    },
+    {
+      "algorithm": "DE",
+      "method": "Hierarchical",
+      "e_cap": {
+        "LFP_Battery": 1810.4,
+        "VRB_Battery": 24.18,
+        "Supercapacitor": 8.18,
+        "Flywheel": 19.73
+      },
+      "p_cap": {
+        "LFP_Battery": 497.37,
+        "VRB_Battery": 472.25,
+        "Supercapacitor": 172.96,
+        "Flywheel": 30.19
+      },
+      "lcc": 5572773.61,
+      "ler": 0.0,
+      "grid": 257.32,
+      "time_s": 1496.8
+    },
+    {
+      "algorithm": "GA",
+      "method": "DBSCAN",
+      "e_cap": {
+        "LFP_Battery": 2996.42,
+        "VRB_Battery": 2.31,
+        "H2_FuelCell": 8.45,
+        "Supercapacitor": 28.09,
+        "Flywheel": 0.7
+      },
+      "p_cap": {
+        "LFP_Battery": 251.65,
+        "VRB_Battery": 0.46,
+        "H2_FuelCell": 0.84,
+        "Supercapacitor": 26.6,
+        "Flywheel": 3.51
+      },
+      "lcc": 6690307.74,
+      "ler": 0.0,
+      "grid": 363.14,
+      "time_s": 2120.1
+    },
+    {
+      "algorithm": "PSO",
+      "method": "DBSCAN",
+      "e_cap": {
+        "LFP_Battery": 3045.44,
+        "VRB_Battery": 0.4,
+        "H2_FuelCell": 8.91,
+        "Supercapacitor": 0.0,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 133.04,
+        "VRB_Battery": 266.45,
+        "H2_FuelCell": 546.24,
+        "Supercapacitor": 67.72,
+        "Flywheel": 57.34
+      },
+      "lcc": 6448111.9,
+      "ler": 0.0,
+      "grid": 105.8,
+      "time_s": 1828.6
+    },
+    {
+      "algorithm": "DE",
+      "method": "DBSCAN",
+      "e_cap": {
+        "LFP_Battery": 3112.27,
+        "VRB_Battery": 2.07,
+        "H2_FuelCell": 43.24
+      },
+      "p_cap": {
+        "LFP_Battery": 271.17,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 39.13
+      },
+      "lcc": 6622333.38,
+      "ler": 0.0,
+      "grid": 73.47,
+      "time_s": 1397.2
+    }
+  ]
+}

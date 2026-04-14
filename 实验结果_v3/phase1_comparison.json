@@ -1,0 +1,78 @@
+{
+  "phase": "1_grid_interaction",
+  "methods": [
+    {
+      "name": "Hierarchical",
+      "lcc": 2834763.278390987,
+      "weighted_ler": 0.0,
+      "per_day_ler": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      },
+      "e_cap": {
+        "LFP_Battery": 1226.1654814794776,
+        "VRB_Battery": 8.967375409436626,
+        "H2_FuelCell": 7.248763857690461,
+        "Supercapacitor": 1.1827346460616894,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 235.33003490407884,
+        "VRB_Battery": 1.7934750818873253,
+        "H2_FuelCell": 0.7248763857690461,
+        "Supercapacitor": 11.827346460616894,
+        "Flywheel": 0.0
+      },
+      "p_grid_max": 117.08862757042849,
+      "cost_breakdown": {
+        "investment": 1364243.3057722384,
+        "om": 209350.82855804177,
+        "replacement": 1008645.8133038807,
+        "residual": 124136.06675768805,
+        "running_daily": 51.59717774171422,
+        "running_lifetime": 376659.39751451375,
+        "grid_annual_buy_kwh": 158113.69202725997,
+        "grid_annual_sell_kwh": 121689.40777938432
+      },
+      "total_time": 1464.675015926361
+    },
+    {
+      "name": "DBSCAN",
+      "lcc": 2614442.0164553626,
+      "weighted_ler": 0.0,
+      "per_day_ler": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "e_cap": {
+        "LFP_Battery": 827.0649489672469,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 0.9622628555225486,
+        "Supercapacitor": 0.9118910603934808,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 413.53247448362345,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 0.09622628555225488,
+        "Supercapacitor": 9.118910603934808,
+        "Flywheel": 0.0
+      },
+      "p_grid_max": 315.6116571405547,
+      "cost_breakdown": {
+        "investment": 1194717.4945224891,
+        "om": 206076.02512405792,
+        "replacement": 755498.2096023628,
+        "residual": 91779.27867934672,
+        "running_daily": 75.3328172446301,
+        "running_lifetime": 549929.5658857997,
+        "grid_annual_buy_kwh": 128801.31397722811,
+        "grid_annual_sell_kwh": 65295.293835450095
+      },
+      "total_time": 1719.1423692703247
+    }
+  ]
+}

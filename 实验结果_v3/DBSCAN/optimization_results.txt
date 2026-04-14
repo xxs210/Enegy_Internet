@@ -1,0 +1,34 @@
+Method: DBSCAN
+Typical days: 4
+Weights: {0: 0.007957559681697613, 1: 0.007957559681697613, 2: 0.007957559681697613, 3: 0.9761273209549072}
+
+Best LCC: 2,614,442.02
+Weighted LER: 0.0000%
+Grid Max: 315.6 kW
+
+  TD0: LER=0.0000%, Buy=1446.1kWh, Sell=78.9kWh, W=0.008
+  TD1: LER=0.0000%, Buy=1181.8kWh, Sell=78.9kWh, W=0.008
+  TD2: LER=0.0000%, Buy=850.1kWh, Sell=78.9kWh, W=0.008
+  TD3: LER=0.0000%, Buy=333.2kWh, Sell=181.3kWh, W=0.976
+
+Cost breakdown:
+  Investment: 1,194,717
+  O&M: 206,076
+  Replacement: 755,498
+  Residual: 91,779
+  Running(daily): 75.33
+  Running(lifetime): 549,930
+  Grid Annual Buy: 128,801.3 kWh
+  Grid Annual Sell: 65,295.3 kWh
+
+ESS                    E(kWh)        P(kW)   C-rate
+----------------------------------------------------
+LFP                  827.06       413.53    0.500
+VRB                    0.00         0.00    0.000
+H2-FC                  0.96         0.10    0.100
+SC                     0.91         9.12   10.000
+FW                     0.00         0.00    0.000
+Grid                              315.61
+
+GA params: Pop=40, Gen=30
+Total time: 1719.1s (28.7min)

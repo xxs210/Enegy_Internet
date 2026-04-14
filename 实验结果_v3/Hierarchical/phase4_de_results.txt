@@ -1,0 +1,48 @@
+Algorithm: DE
+Method: Hierarchical
+LCC: 5,572,773.61
+LER: 0.0000%
+Grid: 257.3kW
+Time: 1496.8s (24.9min)
+Pop=30, Gen=25, CB=500
+
+ESS                    E(kWh)        P(kW)
+------------------------------------------
+LFP_Battery           1810.40       497.37
+VRB_Battery             24.18       472.25
+Supercapacitor           8.18       172.96
+Flywheel                19.73        30.19
+Grid                                257.32
+
+Lifespan Info:
+  LFP_Battery: Life=10.0yr, Repl=2
+  VRB_Battery: Life=15.0yr, Repl=1
+  Supercapacitor: Life=20.0yr, Repl=0
+  Flywheel: Life=20.0yr, Repl=0
+
+Convergence Log:
+  Gen   0 | Best LCC: 10,915,010.45 | Avg: 24,181,358.61 | Time: 0.0s
+  Gen   1 | Best LCC: 10,915,010.45 | Avg: 20,985,655.72 | Time: 73.5s
+  Gen   2 | Best LCC: 10,543,719.20 | Avg: 17,547,845.57 | Time: 70.7s
+  Gen   3 | Best LCC: 9,277,386.86 | Avg: 15,118,795.52 | Time: 60.9s
+  Gen   4 | Best LCC: 9,277,386.86 | Avg: 14,290,301.47 | Time: 53.8s
+  Gen   5 | Best LCC: 8,322,301.16 | Avg: 13,133,657.52 | Time: 48.0s
+  Gen   6 | Best LCC: 8,322,301.16 | Avg: 12,499,271.17 | Time: 55.1s
+  Gen   7 | Best LCC: 8,322,301.16 | Avg: 11,723,746.30 | Time: 52.5s
+  Gen   8 | Best LCC: 7,885,899.91 | Avg: 11,398,946.41 | Time: 52.1s
+  Gen   9 | Best LCC: 7,885,899.91 | Avg: 10,881,785.85 | Time: 50.1s
+  Gen  10 | Best LCC: 7,885,899.91 | Avg: 10,724,585.69 | Time: 58.4s
+  Gen  11 | Best LCC: 7,885,899.91 | Avg: 10,295,044.25 | Time: 55.3s
+  Gen  12 | Best LCC: 7,803,922.57 | Avg: 10,007,351.25 | Time: 54.4s
+  Gen  13 | Best LCC: 7,355,166.36 | Avg: 9,220,725.54 | Time: 62.0s
+  Gen  14 | Best LCC: 7,250,561.94 | Avg: 9,052,431.41 | Time: 53.6s
+  Gen  15 | Best LCC: 7,250,561.94 | Avg: 8,859,383.39 | Time: 62.2s
+  Gen  16 | Best LCC: 7,018,692.30 | Avg: 8,692,458.47 | Time: 58.0s
+  Gen  17 | Best LCC: 6,867,945.32 | Avg: 8,412,100.27 | Time: 59.8s
+  Gen  18 | Best LCC: 6,867,945.32 | Avg: 8,162,338.10 | Time: 43.7s
+  Gen  19 | Best LCC: 5,823,657.58 | Avg: 7,735,194.06 | Time: 57.6s
+  Gen  20 | Best LCC: 5,823,657.58 | Avg: 7,592,459.32 | Time: 61.6s
+  Gen  21 | Best LCC: 5,823,657.58 | Avg: 7,324,839.37 | Time: 68.4s
+  Gen  22 | Best LCC: 5,823,657.58 | Avg: 7,108,248.83 | Time: 59.9s
+  Gen  23 | Best LCC: 5,572,773.61 | Avg: 6,818,601.54 | Time: 57.2s
+  Gen  24 | Best LCC: 5,572,773.61 | Avg: 6,681,683.88 | Time: 54.2s

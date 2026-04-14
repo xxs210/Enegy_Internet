@@ -1,0 +1,65 @@
+{
+  "phase": "3_battery_aging_cb500",
+  "scenarios": [
+    {
+      "method": "K-means",
+      "aging": "Fixed",
+      "lcc": 5150125.38,
+      "ler": 0.0,
+      "grid_max": 81.5,
+      "annual_carbon": 111.0,
+      "investment": 2708080.0,
+      "replacement": 1932351.0
+    },
+    {
+      "method": "K-means",
+      "aging": "Dynamic",
+      "lcc": 6153708.58,
+      "ler": 0.0,
+      "grid_max": 265.0,
+      "annual_carbon": 114.8,
+      "investment": 3647850.0,
+      "replacement": 2156481.0
+    },
+    {
+      "method": "Hierarchical",
+      "aging": "Fixed",
+      "lcc": 4938427.48,
+      "ler": 0.0,
+      "grid_max": 199.6,
+      "annual_carbon": 119.4,
+      "investment": 2499592.0,
+      "replacement": 1816149.0
+    },
+    {
+      "method": "Hierarchical",
+      "aging": "Dynamic",
+      "lcc": 9408220.98,
+      "ler": 0.0,
+      "grid_max": 258.4,
+      "annual_carbon": 116.1,
+      "investment": 8482522.0,
+      "replacement": 381443.0
+    },
+    {
+      "method": "DBSCAN",
+      "aging": "Fixed",
+      "lcc": 6162919.0,
+      "ler": 0.0,
+      "grid_max": 203.6,
+      "annual_carbon": 2.6,
+      "investment": 4287286.0,
+      "replacement": 3205399.0
+    },
+    {
+      "method": "DBSCAN",
+      "aging": "Dynamic",
+      "lcc": 7217358.04,
+      "ler": 0.0,
+      "grid_max": 220.2,
+      "annual_carbon": 2.6,
+      "investment": 3903926.0,
+      "replacement": 4300717.0
+    }
+  ]
+}

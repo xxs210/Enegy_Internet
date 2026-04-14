@@ -1,0 +1,39 @@
+Method: Hierarchical
+Phase: 2 (Carbon Constraint)
+Carbon Budget Daily: 800 kgCO2
+Carbon Tax Rate: 0.05 yuan/kgCO2
+Emission Factor: 0.785 kgCO2/kWh
+Typical days: 3
+Weights: {0: 0.29620253164556964, 1: 0.002531645569620253, 2: 0.7012658227848101}
+
+Best LCC: 4,088,810.38
+Weighted LER: 0.0000%
+Grid Max: 151.7 kW
+Annual Carbon: 134.7 tCO2
+
+  TD0: LER=0.0000%, Buy=817.0kWh, Sell=37.9kWh, CO2=641.3kg, W=0.296
+  TD1: LER=0.0000%, Buy=344.4kWh, Sell=263.2kWh, CO2=270.3kg, W=0.003
+  TD2: LER=0.0000%, Buy=323.9kWh, Sell=346.4kWh, CO2=254.3kg, W=0.701
+
+Cost breakdown:
+  Investment: 1,851,350
+  O&M: 208,809
+  Replacement: 1,294,954
+  Residual: 188,964
+  Running(daily): 126.39
+  Running(lifetime): 922,662
+  Grid Annual Buy: 171,560.8 kWh
+  Grid Annual Sell: 93,009.4 kWh
+  Annual Carbon: 134.7 tCO2
+
+ESS                    E(kWh)        P(kW)   C-rate
+----------------------------------------------------
+LFP                  710.59       194.73    0.274
+VRB                  173.67        34.73    0.200
+H2-FC                 29.58         2.96    0.100
+SC                     0.00        71.70    0.000
+FW                     0.80         3.99    5.000
+Grid                              151.69
+
+GA params: Pop=20, Gen=20
+Total time: 790.0s (13.2min)

@@ -1,0 +1,6 @@
+TD0: cost=321.57, LER=0.0000%, Buy=788.2, Sell=30.9, Carbon=618.7
+TD1: cost=40.05, LER=0.0000%, Buy=341.9, Sell=339.3, Carbon=268.4
+TD2: cost=-15.71, LER=0.0000%, Buy=317.7, Sell=487.2, Carbon=249.4
+
+50 solves in 52.87s (1057.3ms/solve)
+Estimated 20pop*20gen*3td = 1200 evals = 21.1min

@@ -1,0 +1,10 @@
+Algorithm: DE
+Method: DBSCAN
+LCC: 6,622,333.38
+LER: 0.0000%
+Grid: 73.5kW
+  LFP: E=3112.3kWh, P=271.2kW, Life=10.0yr, Repl=2
+  VRB: E=2.1kWh, P=0.0kW, Life=15.0yr, Repl=1
+  H2-FC: E=43.2kWh, P=39.1kW, Life=20.0yr, Repl=0
+
+Total time: 1267.8s

@@ -1,0 +1,396 @@
+
+######################################################################
+#  Aging Model: Fixed
+######################################################################
+
+======================================================================
+  Phase3 - Battery Aging: K-means
+  Dynamic Lifespan: False
+======================================================================
+Typical days: 3
+Weights: {0: 0.2759493670886076, 1: 0.3924050632911392, 2: 0.33164556962025316}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=530.0kWh, Load=1588.2kWh, Gap=1058.2kWh, W=0.276
+  TD1: PV=1255.6kWh, Load=1587.0kWh, Gap=331.4kWh, W=0.392
+  TD2: PV=1406.1kWh, Load=1586.3kWh, Gap=180.2kWh, W=0.332
+Pop=20, Gen=20, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 20,378,563.56 | Avg: 33,971,197.18 | GridMax: 236.5kW | OK | Time: 89.2s
+Gen   1 | Best LCC: 18,896,808.53 | Avg: 25,169,151.96 | GridMax: 222.0kW | OK | Time: 38.1s
+Gen   2 | Best LCC: 15,649,386.90 | Avg: 21,201,808.97 | GridMax: 220.5kW | OK | Time: 45.8s
+Gen   3 | Best LCC: 13,888,522.13 | Avg: 18,967,246.49 | GridMax: 183.8kW | OK | Time: 30.1s
+Gen   4 | Best LCC: 12,789,116.79 | Avg: 43,949,413.52 | GridMax: 116.5kW | OK | Time: 35.2s
+Gen   5 | Best LCC: 11,555,606.76 | Avg: 14,403,229.13 | GridMax: 198.3kW | OK | Time: 37.7s
+Gen   6 | Best LCC: 8,999,161.94 | Avg: 31,369,842.96 | GridMax: 154.4kW | OK | Time: 36.6s
+Gen   7 | Best LCC: 8,999,161.94 | Avg: 11,671,506.74 | GridMax: 154.4kW | OK | Time: 21.0s
+Gen   8 | Best LCC: 8,032,541.16 | Avg: 9,788,998.22 | GridMax: 71.6kW | OK | Time: 30.7s
+Gen   9 | Best LCC: 7,950,629.16 | Avg: 21,739,117.84 | GridMax: 144.7kW | OK | Time: 28.4s
+Gen  10 | Best LCC: 7,585,638.38 | Avg: 8,501,712.68 | GridMax: 118.3kW | OK | Time: 26.3s
+Gen  11 | Best LCC: 6,973,197.87 | Avg: 8,209,020.70 | GridMax: 66.2kW | OK | Time: 43.9s
+Gen  12 | Best LCC: 6,973,197.87 | Avg: 71,300,580.80 | GridMax: 66.2kW | OK | Time: 37.6s
+Gen  13 | Best LCC: 6,955,718.77 | Avg: 26,909,291.69 | GridMax: 91.9kW | OK | Time: 39.6s
+Gen  14 | Best LCC: 5,975,587.62 | Avg: 7,306,831.05 | GridMax: 75.2kW | OK | Time: 26.4s
+Gen  15 | Best LCC: 5,975,587.62 | Avg: 13,634,802.20 | GridMax: 75.2kW | OK | Time: 33.0s
+Gen  16 | Best LCC: 5,481,868.45 | Avg: 60,135,572.24 | GridMax: 81.6kW | OK | Time: 32.7s
+Gen  17 | Best LCC: 5,407,545.53 | Avg: 6,282,688.04 | GridMax: 67.3kW | OK | Time: 38.7s
+Gen  18 | Best LCC: 5,305,157.25 | Avg: 5,832,395.17 | GridMax: 67.3kW | OK | Time: 37.9s
+Gen  19 | Best LCC: 5,150,125.38 | Avg: 5,888,194.34 | GridMax: 81.5kW | OK | Time: 27.4s
+
+Optimization done! Total time: 736.4s (12.3min)
+
+--- K-means Results (Aging=Fixed) ---
+LCC: 5,150,125.38
+Weighted LER: 0.0000%
+Grid Max: 81.5 kW
+Annual Carbon: 111.0 tCO2
+  LFP: Life=10.0yr, Cycles/yr=213, Repl=1, Discharge/day=530.0kWh
+  H2-FC: Life=20.0yr, Cycles/yr=101, Repl=0, Discharge/day=40.7kWh
+  FW: Life=20.0yr, Cycles/yr=1011, Repl=0, Discharge/day=24.2kWh
+  TD0: LER=0.0000%, Buy=636.9kWh, Sell=20.4kWh, CO2=500.0kg, W=0.276
+  TD1: LER=0.0000%, Buy=303.3kWh, Sell=408.6kWh, CO2=238.1kg, W=0.392
+  TD2: LER=0.0000%, Buy=279.3kWh, Sell=556.6kWh, CO2=219.2kg, W=0.332
+Cost: Inv=2,708,080, OM=215,319, Rep=1,932,351, Res=217,635, Run(daily)=70.14, Run(lifetime)=512,011
+Grid: AnnualBuy=141,408.0kWh, AnnualSell=127,946.4kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 1296.95       648.48    0.500       10.0      1
+VRB                    0.00        62.00    0.000       15.0      1
+H2-FC                158.11        15.81    0.100       20.0      0
+SC                     0.00        30.79    0.000       20.0      0
+FW                    10.91        54.54    5.000       20.0      0
+Grid                               81.55
+
+======================================================================
+  Phase3 - Battery Aging: Hierarchical
+  Dynamic Lifespan: False
+======================================================================
+Typical days: 3
+Weights: {0: 0.29620253164556964, 1: 0.002531645569620253, 2: 0.7012658227848101}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=568.9kWh, Load=1588.2kWh, Gap=1019.3kWh, W=0.296
+  TD1: PV=1272.6kWh, Load=1589.6kWh, Gap=317.0kWh, W=0.003
+  TD2: PV=1331.3kWh, Load=1586.6kWh, Gap=255.4kWh, W=0.701
+Pop=20, Gen=20, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 17,444,417.00 | Avg: 32,414,777.37 | GridMax: 387.0kW | OK | Time: 82.9s
+Gen   1 | Best LCC: 17,444,417.00 | Avg: 26,507,002.57 | GridMax: 387.0kW | OK | Time: 20.1s
+Gen   2 | Best LCC: 12,580,800.11 | Avg: 23,748,245.13 | GridMax: 371.1kW | OK | Time: 33.9s
+Gen   3 | Best LCC: 7,480,405.28 | Avg: 17,858,339.28 | GridMax: 216.4kW | OK | Time: 38.3s
+Gen   4 | Best LCC: 7,480,405.28 | Avg: 11,331,146.44 | GridMax: 216.4kW | OK | Time: 42.2s
+Gen   5 | Best LCC: 7,141,595.26 | Avg: 34,358,421.27 | GridMax: 221.7kW | OK | Time: 27.1s
+Gen   6 | Best LCC: 6,599,569.22 | Avg: 7,809,000.90 | GridMax: 216.4kW | OK | Time: 35.3s
+Gen   7 | Best LCC: 6,312,758.86 | Avg: 7,080,499.87 | GridMax: 209.4kW | OK | Time: 22.5s
+Gen   8 | Best LCC: 5,704,118.22 | Avg: 6,727,159.49 | GridMax: 181.2kW | OK | Time: 25.0s
+Gen   9 | Best LCC: 5,704,118.22 | Avg: 6,377,272.80 | GridMax: 181.2kW | OK | Time: 27.3s
+Gen  10 | Best LCC: 5,618,154.38 | Avg: 56,798,294.19 | GridMax: 209.7kW | OK | Time: 25.1s
+Gen  11 | Best LCC: 5,533,841.54 | Avg: 5,959,798.56 | GridMax: 209.5kW | OK | Time: 16.3s
+Gen  12 | Best LCC: 5,533,841.54 | Avg: 5,706,590.45 | GridMax: 209.5kW | OK | Time: 23.0s
+Gen  13 | Best LCC: 5,533,841.54 | Avg: 5,789,899.07 | GridMax: 209.5kW | OK | Time: 22.8s
+Gen  14 | Best LCC: 5,501,739.86 | Avg: 5,730,342.23 | GridMax: 209.6kW | OK | Time: 27.1s
+Gen  15 | Best LCC: 5,453,169.15 | Avg: 5,564,363.69 | GridMax: 197.0kW | OK | Time: 38.4s
+Gen  16 | Best LCC: 5,453,169.15 | Avg: 5,625,465.69 | GridMax: 197.0kW | OK | Time: 30.9s
+Gen  17 | Best LCC: 5,100,801.21 | Avg: 5,567,405.80 | GridMax: 199.1kW | OK | Time: 52.0s
+Gen  18 | Best LCC: 5,100,801.21 | Avg: 6,865,116.12 | GridMax: 199.1kW | OK | Time: 31.9s
+Gen  19 | Best LCC: 4,938,427.48 | Avg: 5,367,004.67 | GridMax: 199.6kW | OK | Time: 28.2s
+
+Optimization done! Total time: 650.4s (10.8min)
+
+--- Hierarchical Results (Aging=Fixed) ---
+LCC: 4,938,427.48
+Weighted LER: 0.0000%
+Grid Max: 199.6 kW
+Annual Carbon: 119.4 tCO2
+  LFP: Life=10.0yr, Cycles/yr=218, Repl=1, Discharge/day=458.3kWh
+  VRB: Life=15.0yr, Cycles/yr=167, Repl=1, Discharge/day=2.2kWh
+  H2-FC: Life=20.0yr, Cycles/yr=101, Repl=0, Discharge/day=0.6kWh
+  FW: Life=20.0yr, Cycles/yr=327, Repl=0, Discharge/day=96.4kWh
+  TD0: LER=0.0000%, Buy=636.9kWh, Sell=49.9kWh, CO2=500.0kg, W=0.296
+  TD1: LER=0.0000%, Buy=340.6kWh, Sell=421.1kWh, CO2=267.3kg, W=0.003
+  TD2: LER=0.0000%, Buy=323.9kWh, Sell=490.4kWh, CO2=254.3kg, W=0.701
+Cost: Inv=2,499,592, OM=209,157, Rep=1,816,149, Res=208,340, Run(daily)=85.19, Run(lifetime)=621,870
+Grid: AnnualBuy=152,095.5kWh, AnnualSell=131,305.6kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 1096.72       418.46    0.382       10.0      1
+VRB                    5.53         1.11    0.200       15.0      1
+H2-FC                  2.43         0.24    0.100       20.0      0
+SC                     0.00        24.02    0.000       20.0      0
+FW                   134.49        15.59    0.116       20.0      0
+Grid                              199.60
+
+======================================================================
+  Phase3 - Battery Aging: DBSCAN
+  Dynamic Lifespan: False
+======================================================================
+Typical days: 4
+Weights: {0: 0.007957559681697613, 1: 0.007957559681697613, 2: 0.007957559681697613, 3: 0.9761273209549072}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=0.0kWh, Load=1596.4kWh, Gap=1596.4kWh, W=0.008
+  TD1: PV=233.9kWh, Load=1594.3kWh, Gap=1360.4kWh, W=0.008
+  TD2: PV=536.6kWh, Load=1590.4kWh, Gap=1053.9kWh, W=0.008
+  TD3: PV=1152.4kWh, Load=1586.8kWh, Gap=434.4kWh, W=0.976
+Pop=20, Gen=20, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 19,400,796.79 | Avg: 45,581,917.94 | GridMax: 210.7kW | OK | Time: 111.1s
+Gen   1 | Best LCC: 17,973,593.84 | Avg: 28,507,582.94 | GridMax: 239.6kW | OK | Time: 63.5s
+Gen   2 | Best LCC: 11,619,947.94 | Avg: 27,944,894.76 | GridMax: 271.7kW | OK | Time: 63.7s
+Gen   3 | Best LCC: 11,619,947.94 | Avg: 19,541,302.28 | GridMax: 271.7kW | OK | Time: 33.5s
+Gen   4 | Best LCC: 11,619,947.94 | Avg: 16,572,458.49 | GridMax: 271.7kW | OK | Time: 37.0s
+Gen   5 | Best LCC: 10,729,075.41 | Avg: 14,192,396.43 | GridMax: 272.0kW | OK | Time: 36.1s
+Gen   6 | Best LCC: 10,729,075.41 | Avg: 12,042,817.10 | GridMax: 272.0kW | OK | Time: 30.0s
+Gen   7 | Best LCC: 9,567,488.70 | Avg: 12,663,382.81 | GridMax: 183.2kW | OK | Time: 37.6s
+Gen   8 | Best LCC: 9,567,488.70 | Avg: 10,772,805.53 | GridMax: 183.2kW | OK | Time: 25.8s
+Gen   9 | Best LCC: 7,828,896.34 | Avg: 10,106,115.05 | GridMax: 214.0kW | OK | Time: 35.8s
+Gen  10 | Best LCC: 6,857,946.44 | Avg: 9,267,980.13 | GridMax: 203.6kW | OK | Time: 34.4s
+Gen  11 | Best LCC: 6,857,946.44 | Avg: 8,580,393.07 | GridMax: 203.6kW | OK | Time: 26.8s
+Gen  12 | Best LCC: 6,857,946.44 | Avg: 7,540,018.18 | GridMax: 203.6kW | OK | Time: 29.3s
+Gen  13 | Best LCC: 6,691,140.07 | Avg: 7,234,933.73 | GridMax: 203.6kW | OK | Time: 25.8s
+Gen  14 | Best LCC: 6,663,393.16 | Avg: 6,945,788.61 | GridMax: 203.6kW | OK | Time: 29.7s
+Gen  15 | Best LCC: 6,385,595.17 | Avg: 6,852,585.01 | GridMax: 203.6kW | OK | Time: 36.8s
+Gen  16 | Best LCC: 6,385,595.17 | Avg: 7,400,671.91 | GridMax: 203.6kW | OK | Time: 41.5s
+Gen  17 | Best LCC: 6,332,409.47 | Avg: 6,599,493.66 | GridMax: 203.6kW | OK | Time: 30.0s
+Gen  18 | Best LCC: 6,271,435.83 | Avg: 6,743,358.81 | GridMax: 203.6kW | OK | Time: 48.9s
+Gen  19 | Best LCC: 6,162,919.00 | Avg: 6,440,645.81 | GridMax: 203.6kW | OK | Time: 29.6s
+
+Optimization done! Total time: 807.0s (13.5min)
+
+--- DBSCAN Results (Aging=Fixed) ---
+LCC: 6,162,919.00
+Weighted LER: 0.0000%
+Grid Max: 203.6 kW
+Annual Carbon: 2.6 tCO2
+  LFP: Life=10.0yr, Cycles/yr=172, Repl=1, Discharge/day=922.0kWh
+  VRB: Life=15.0yr, Cycles/yr=167, Repl=1, Discharge/day=52.9kWh
+  H2-FC: Life=20.0yr, Cycles/yr=101, Repl=0, Discharge/day=3.2kWh
+  FW: Life=20.0yr, Cycles/yr=212, Repl=0, Discharge/day=40.0kWh
+  TD0: LER=0.0000%, Buy=636.9kWh, Sell=50.9kWh, CO2=500.0kg, W=0.008
+  TD1: LER=0.0000%, Buy=409.2kWh, Sell=50.9kWh, CO2=321.2kg, W=0.008
+  TD2: LER=0.0000%, Buy=96.4kWh, Sell=60.0kWh, CO2=75.7kg, W=0.008
+  TD3: LER=0.0000%, Buy=0.0kWh, Sell=582.9kWh, CO2=0.0kg, W=0.976
+Cost: Inv=4,287,286, OM=223,513, Rep=3,205,399, Res=410,982, Run(daily)=-156.48, Run(lifetime)=-1,142,297
+Grid: AnnualBuy=3,318.5kWh, AnnualSell=208,155.9kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 2802.11       432.81    0.154       10.0      1
+VRB                  135.70        27.14    0.200       15.0      1
+H2-FC                 12.31         1.23    0.100       20.0      0
+SC                     0.00        66.01    0.000       20.0      0
+FW                    85.85        34.29    0.399       20.0      0
+Grid                              203.62
+
+######################################################################
+#  Aging Model: Dynamic
+######################################################################
+
+======================================================================
+  Phase3 - Battery Aging: K-means
+  Dynamic Lifespan: True
+======================================================================
+Typical days: 3
+Weights: {0: 0.2759493670886076, 1: 0.3924050632911392, 2: 0.33164556962025316}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=530.0kWh, Load=1588.2kWh, Gap=1058.2kWh, W=0.276
+  TD1: PV=1255.6kWh, Load=1587.0kWh, Gap=331.4kWh, W=0.392
+  TD2: PV=1406.1kWh, Load=1586.3kWh, Gap=180.2kWh, W=0.332
+Pop=20, Gen=20, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 16,419,204.29 | Avg: 24,947,388.03 | GridMax: 410.6kW | OK | Time: 63.4s
+Gen   1 | Best LCC: 14,402,250.86 | Avg: 53,481,747.26 | GridMax: 180.8kW | OK | Time: 39.3s
+Gen   2 | Best LCC: 11,514,346.29 | Avg: 17,177,710.04 | GridMax: 330.5kW | OK | Time: 27.0s
+Gen   3 | Best LCC: 11,514,346.29 | Avg: 15,655,611.73 | GridMax: 330.5kW | OK | Time: 35.9s
+Gen   4 | Best LCC: 9,579,197.27 | Avg: 26,005,491.97 | GridMax: 371.2kW | OK | Time: 38.2s
+Gen   5 | Best LCC: 9,040,001.82 | Avg: 31,722,025.46 | GridMax: 371.2kW | OK | Time: 24.6s
+Gen   6 | Best LCC: 8,956,469.69 | Avg: 90,718,777.37 | GridMax: 371.2kW | OK | Time: 37.2s
+Gen   7 | Best LCC: 8,079,343.14 | Avg: 14,928,972.82 | GridMax: 348.4kW | OK | Time: 29.9s
+Gen   8 | Best LCC: 7,358,831.56 | Avg: 9,113,232.53 | GridMax: 174.2kW | OK | Time: 30.3s
+Gen   9 | Best LCC: 7,358,831.56 | Avg: 35,362,552.57 | GridMax: 174.2kW | OK | Time: 24.1s
+Gen  10 | Best LCC: 7,111,755.97 | Avg: 57,244,041.08 | GridMax: 339.3kW | OK | Time: 29.8s
+Gen  11 | Best LCC: 7,111,755.97 | Avg: 75,900,782.66 | GridMax: 339.3kW | OK | Time: 26.3s
+Gen  12 | Best LCC: 7,111,755.97 | Avg: 56,425,422.39 | GridMax: 339.3kW | OK | Time: 20.0s
+Gen  13 | Best LCC: 7,111,755.97 | Avg: 36,719,123.18 | GridMax: 339.3kW | OK | Time: 28.6s
+Gen  14 | Best LCC: 7,111,755.97 | Avg: 13,474,853.49 | GridMax: 339.3kW | OK | Time: 30.9s
+Gen  15 | Best LCC: 7,011,343.76 | Avg: 35,146,449.48 | GridMax: 339.3kW | OK | Time: 35.1s
+Gen  16 | Best LCC: 6,957,197.76 | Avg: 12,853,254.81 | GridMax: 125.9kW | OK | Time: 21.8s
+Gen  17 | Best LCC: 6,957,197.76 | Avg: 7,146,804.34 | GridMax: 125.9kW | OK | Time: 22.8s
+Gen  18 | Best LCC: 6,153,708.58 | Avg: 10,758,606.04 | GridMax: 265.0kW | OK | Time: 21.5s
+Gen  19 | Best LCC: 6,153,708.58 | Avg: 7,255,152.09 | GridMax: 265.0kW | OK | Time: 27.4s
+
+Optimization done! Total time: 614.2s (10.2min)
+
+--- K-means Results (Aging=Dynamic) ---
+LCC: 6,153,708.58
+Weighted LER: 0.0000%
+Grid Max: 265.0 kW
+Annual Carbon: 114.8 tCO2
+  LFP: Life=10.0yr, Cycles/yr=194, Repl=2, Discharge/day=471.4kWh
+  H2-FC: Life=20.0yr, Cycles/yr=0, Repl=0, Discharge/day=0.0kWh
+  SC: Life=20.0yr, Cycles/yr=555, Repl=0, Discharge/day=67.0kWh
+  FW: Life=20.0yr, Cycles/yr=407, Repl=0, Discharge/day=118.6kWh
+  TD0: LER=0.0000%, Buy=636.9kWh, Sell=66.3kWh, CO2=500.0kg, W=0.276
+  TD1: LER=0.0000%, Buy=329.8kWh, Sell=514.2kWh, CO2=258.9kg, W=0.392
+  TD2: LER=0.0000%, Buy=287.7kWh, Sell=639.9kWh, CO2=225.8kg, W=0.332
+Cost: Inv=3,647,850, OM=211,101, Rep=2,156,481, Res=132,960, Run(daily)=37.16, Run(lifetime)=271,237
+Grid: AnnualBuy=146,220.6kWh, AnnualSell=157,788.2kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 1263.77       522.81    0.414       10.0      2
+VRB                    0.00        18.58    0.000       15.0      1
+H2-FC                 20.29         0.00    0.000       20.0      0
+SC                    44.95        35.05    0.780       20.0      0
+FW                   132.96       155.03    1.166       20.0      0
+Grid                              265.02
+
+======================================================================
+  Phase3 - Battery Aging: Hierarchical
+  Dynamic Lifespan: True
+======================================================================
+Typical days: 3
+Weights: {0: 0.29620253164556964, 1: 0.002531645569620253, 2: 0.7012658227848101}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=568.9kWh, Load=1588.2kWh, Gap=1019.3kWh, W=0.296
+  TD1: PV=1272.6kWh, Load=1589.6kWh, Gap=317.0kWh, W=0.003
+  TD2: PV=1331.3kWh, Load=1586.6kWh, Gap=255.4kWh, W=0.701
+Pop=20, Gen=20, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 11,999,611.49 | Avg: 25,272,394.82 | GridMax: 406.2kW | OK | Time: 62.9s
+Gen   1 | Best LCC: 11,496,060.90 | Avg: 19,574,205.71 | GridMax: 208.7kW | OK | Time: 32.3s
+Gen   2 | Best LCC: 11,496,060.90 | Avg: 35,415,992.90 | GridMax: 208.7kW | OK | Time: 27.3s
+Gen   3 | Best LCC: 10,225,703.94 | Avg: 55,698,610.63 | GridMax: 254.0kW | OK | Time: 32.0s
+Gen   4 | Best LCC: 10,225,703.94 | Avg: 16,651,924.05 | GridMax: 254.0kW | OK | Time: 11.6s
+Gen   5 | Best LCC: 10,225,703.94 | Avg: 17,457,428.52 | GridMax: 254.0kW | OK | Time: 22.5s
+Gen   6 | Best LCC: 10,101,387.64 | Avg: 45,776,786.04 | GridMax: 239.5kW | OK | Time: 33.5s
+Gen   7 | Best LCC: 10,101,387.64 | Avg: 14,836,423.21 | GridMax: 239.5kW | OK | Time: 36.2s
+Gen   8 | Best LCC: 10,101,387.64 | Avg: 12,949,181.24 | GridMax: 239.5kW | OK | Time: 33.5s
+Gen   9 | Best LCC: 9,985,472.48 | Avg: 22,649,160.94 | GridMax: 258.5kW | OK | Time: 32.2s
+Gen  10 | Best LCC: 9,950,263.19 | Avg: 16,354,611.68 | GridMax: 258.1kW | OK | Time: 33.8s
+Gen  11 | Best LCC: 9,950,263.19 | Avg: 10,559,488.97 | GridMax: 258.1kW | OK | Time: 35.3s
+Gen  12 | Best LCC: 9,875,442.35 | Avg: 10,026,968.81 | GridMax: 258.7kW | OK | Time: 38.9s
+Gen  13 | Best LCC: 9,832,572.71 | Avg: 24,989,720.38 | GridMax: 258.4kW | OK | Time: 51.9s
+Gen  14 | Best LCC: 9,832,572.71 | Avg: 10,062,615.00 | GridMax: 258.4kW | OK | Time: 31.0s
+Gen  15 | Best LCC: 9,493,141.48 | Avg: 10,118,893.05 | GridMax: 258.4kW | OK | Time: 33.8s
+Gen  16 | Best LCC: 9,493,141.48 | Avg: 14,257,218.39 | GridMax: 258.4kW | OK | Time: 30.8s
+Gen  17 | Best LCC: 9,493,141.48 | Avg: 21,280,631.64 | GridMax: 258.4kW | OK | Time: 45.8s
+Gen  18 | Best LCC: 9,493,141.48 | Avg: 26,279,072.48 | GridMax: 258.4kW | OK | Time: 45.6s
+Gen  19 | Best LCC: 9,408,220.98 | Avg: 13,265,412.47 | GridMax: 258.4kW | OK | Time: 39.5s
+
+Optimization done! Total time: 710.3s (11.8min)
+
+--- Hierarchical Results (Aging=Dynamic) ---
+LCC: 9,408,220.98
+Weighted LER: 0.0000%
+Grid Max: 258.4 kW
+Annual Carbon: 116.1 tCO2
+  LFP: Life=10.0yr, Cycles/yr=280, Repl=2, Discharge/day=55.4kWh
+  VRB: Life=15.0yr, Cycles/yr=270, Repl=1, Discharge/day=45.0kWh
+  H2-FC: Life=20.0yr, Cycles/yr=94, Repl=0, Discharge/day=279.8kWh
+  SC: Life=20.0yr, Cycles/yr=621, Repl=0, Discharge/day=140.7kWh
+  FW: Life=20.0yr, Cycles/yr=530, Repl=0, Discharge/day=47.9kWh
+  TD0: LER=0.0000%, Buy=636.9kWh, Sell=64.6kWh, CO2=500.0kg, W=0.296
+  TD1: LER=0.0000%, Buy=423.8kWh, Sell=523.8kWh, CO2=332.7kg, W=0.003
+  TD2: LER=0.0000%, Buy=307.4kWh, Sell=470.0kWh, CO2=241.3kg, W=0.701
+Cost: Inv=8,482,522, OM=245,090, Rep=381,443, Res=391,396, Run(daily)=94.60, Run(lifetime)=690,562
+Grid: AnnualBuy=147,943.2kWh, AnnualSell=127,779.5kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                  103.15        44.76    0.434       10.0      2
+VRB                   71.55        14.31    0.200       15.0      1
+H2-FC               1169.39       116.94    0.100       20.0      0
+SC                    84.46       137.13    1.624       20.0      0
+FW                    41.23        90.39    2.192       20.0      0
+Grid                              258.39
+
+======================================================================
+  Phase3 - Battery Aging: DBSCAN
+  Dynamic Lifespan: True
+======================================================================
+Typical days: 4
+Weights: {0: 0.007957559681697613, 1: 0.007957559681697613, 2: 0.007957559681697613, 3: 0.9761273209549072}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=0.0kWh, Load=1596.4kWh, Gap=1596.4kWh, W=0.008
+  TD1: PV=233.9kWh, Load=1594.3kWh, Gap=1360.4kWh, W=0.008
+  TD2: PV=536.6kWh, Load=1590.4kWh, Gap=1053.9kWh, W=0.008
+  TD3: PV=1152.4kWh, Load=1586.8kWh, Gap=434.4kWh, W=0.976
+Pop=20, Gen=20, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 17,243,553.85 | Avg: 25,025,567.36 | GridMax: 420.1kW | OK | Time: 83.6s
+Gen   1 | Best LCC: 15,482,810.44 | Avg: 20,647,465.57 | GridMax: 275.1kW | OK | Time: 49.5s
+Gen   2 | Best LCC: 12,022,257.27 | Avg: 17,226,587.08 | GridMax: 506.3kW | OK | Time: 36.5s
+Gen   3 | Best LCC: 11,709,820.17 | Avg: 16,260,556.44 | GridMax: 289.6kW | OK | Time: 38.4s
+Gen   4 | Best LCC: 11,709,820.17 | Avg: 18,022,904.16 | GridMax: 289.6kW | OK | Time: 61.2s
+Gen   5 | Best LCC: 10,604,875.88 | Avg: 18,205,293.30 | GridMax: 248.5kW | OK | Time: 59.2s
+Gen   6 | Best LCC: 9,316,768.38 | Avg: 18,369,297.17 | GridMax: 244.0kW | OK | Time: 43.9s
+Gen   7 | Best LCC: 9,316,768.38 | Avg: 12,153,190.67 | GridMax: 244.0kW | OK | Time: 41.8s
+Gen   8 | Best LCC: 8,950,467.70 | Avg: 10,452,002.81 | GridMax: 248.5kW | OK | Time: 30.7s
+Gen   9 | Best LCC: 8,950,467.70 | Avg: 20,073,835.50 | GridMax: 248.5kW | OK | Time: 29.0s
+Gen  10 | Best LCC: 8,748,362.81 | Avg: 9,454,441.53 | GridMax: 271.2kW | OK | Time: 32.5s
+Gen  11 | Best LCC: 8,245,104.52 | Avg: 14,512,853.48 | GridMax: 244.0kW | OK | Time: 53.8s
+Gen  12 | Best LCC: 8,245,104.52 | Avg: 11,056,610.84 | GridMax: 244.0kW | OK | Time: 38.3s
+Gen  13 | Best LCC: 7,639,255.73 | Avg: 62,955,925.15 | GridMax: 284.3kW | OK | Time: 36.7s
+Gen  14 | Best LCC: 7,345,257.32 | Avg: 8,738,596.52 | GridMax: 300.3kW | OK | Time: 21.8s
+Gen  15 | Best LCC: 7,345,257.32 | Avg: 7,971,996.10 | GridMax: 300.3kW | OK | Time: 36.1s
+Gen  16 | Best LCC: 7,266,192.20 | Avg: 9,065,534.13 | GridMax: 224.0kW | OK | Time: 42.4s
+Gen  17 | Best LCC: 7,266,192.20 | Avg: 7,741,350.70 | GridMax: 224.0kW | OK | Time: 44.9s
+Gen  18 | Best LCC: 7,217,358.04 | Avg: 7,520,441.45 | GridMax: 220.2kW | OK | Time: 39.6s
+Gen  19 | Best LCC: 7,217,358.04 | Avg: 8,396,681.44 | GridMax: 220.2kW | OK | Time: 41.3s
+
+Optimization done! Total time: 861.4s (14.4min)
+
+--- DBSCAN Results (Aging=Dynamic) ---
+LCC: 7,217,358.04
+Weighted LER: 0.0000%
+Grid Max: 220.2 kW
+Annual Carbon: 2.6 tCO2
+  LFP: Life=10.0yr, Cycles/yr=172, Repl=2, Discharge/day=944.8kWh
+  VRB: Life=15.0yr, Cycles/yr=167, Repl=1, Discharge/day=37.2kWh
+  H2-FC: Life=20.0yr, Cycles/yr=101, Repl=0, Discharge/day=37.4kWh
+  SC: Life=20.0yr, Cycles/yr=1112, Repl=0, Discharge/day=5.0kWh
+  TD0: LER=0.0000%, Buy=636.9kWh, Sell=52.2kWh, CO2=500.0kg, W=0.008
+  TD1: LER=0.0000%, Buy=403.0kWh, Sell=52.1kWh, CO2=316.4kg, W=0.008
+  TD2: LER=0.0000%, Buy=88.7kWh, Sell=58.0kWh, CO2=69.7kg, W=0.008
+  TD3: LER=0.0000%, Buy=0.0kWh, Sell=589.1kWh, CO2=0.0kg, W=0.976
+Cost: Inv=3,903,926, OM=227,569, Rep=4,300,717, Res=59,053, Run(daily)=-158.33, Run(lifetime)=-1,155,801
+Grid: AnnualBuy=3,278.3kWh, AnnualSell=210,353.1kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 2858.72       173.56    0.061       10.0      2
+VRB                   95.47        19.09    0.200       15.0      1
+H2-FC                145.21        14.52    0.100       20.0      0
+SC                     1.67        16.69   10.000       20.0      0
+FW                     0.00         0.00    0.000       20.0      0
+Grid                              220.17
+
+================================================================================
+  Phase3 - Battery Aging: Fixed vs Dynamic Lifespan Comparison
+================================================================================
+
+Aging      Method                    LCC        LER    GridMax  CO2(t/yr)
+----------------------------------------------------------------------
+Fixed      K-means          5,150,125.38    0.0000%       81.5      111.0
+Fixed      Hierarchical     4,938,427.48    0.0000%      199.6      119.4
+Fixed      DBSCAN           6,162,919.00    0.0000%      203.6        2.6
+Dynamic    K-means          6,153,708.58    0.0000%      265.0      114.8
+Dynamic    Hierarchical     9,408,220.98    0.0000%      258.4      116.1
+Dynamic    DBSCAN           7,217,358.04    0.0000%      220.2        2.6
+
+Aging      Method           LFP_life   LFP_repl   VRB_life    H2_life
+--------------------------------------------------------------------
+Fixed      K-means              10.0          1       15.0       20.0
+Fixed      Hierarchical         10.0          1       15.0       20.0
+Fixed      DBSCAN               10.0          1       15.0       20.0
+Dynamic    K-means              10.0          2       15.0       20.0
+Dynamic    Hierarchical         10.0          2       15.0       20.0
+Dynamic    DBSCAN               10.0          2       15.0       20.0
+
+Results saved: phase3_comparison.json

@@ -1,0 +1,10 @@
+Algorithm: PSO
+Method: DBSCAN
+LCC: 6,448,111.90
+LER: 0.0000%
+Grid: 105.8kW
+  LFP: E=3045.4kWh, P=133.0kW, Life=10.0yr, Repl=2
+  VRB: E=0.4kWh, P=266.4kW, Life=15.0yr, Repl=1
+  H2-FC: E=8.9kWh, P=546.2kW, Life=20.0yr, Repl=0
+
+Total time: 1826.7s

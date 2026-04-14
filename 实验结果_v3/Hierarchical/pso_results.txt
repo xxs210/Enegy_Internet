@@ -1,0 +1,10 @@
+Algorithm: PSO
+Method: Hierarchical
+LCC: 4,129,119.32
+LER: 0.0000%
+Grid: 275.2kW
+  LFP: E=1232.4kWh, P=151.1kW, Life=10.0yr, Repl=2
+  VRB: E=3.6kWh, P=500.0kW, Life=15.0yr, Repl=1
+  SC: E=2.8kWh, P=169.7kW, Life=20.0yr, Repl=0
+
+Total time: 1387.7s

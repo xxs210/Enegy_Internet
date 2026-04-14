@@ -1,0 +1,33 @@
+Method: Hierarchical
+Typical days: 3
+Weights: {0: 0.29620253164556964, 1: 0.002531645569620253, 2: 0.7012658227848101}
+
+Best LCC: 2,834,763.28
+Weighted LER: 0.0000%
+Grid Max: 117.1 kW
+
+  TD0: LER=0.0000%, Buy=697.1kWh, Sell=29.3kWh, W=0.296
+  TD1: LER=0.0000%, Buy=339.8kWh, Sell=393.7kWh, W=0.003
+  TD2: LER=0.0000%, Buy=322.0kWh, Sell=461.6kWh, W=0.701
+
+Cost breakdown:
+  Investment: 1,364,243
+  O&M: 209,351
+  Replacement: 1,008,646
+  Residual: 124,136
+  Running(daily): 51.60
+  Running(lifetime): 376,659
+  Grid Annual Buy: 158,113.7 kWh
+  Grid Annual Sell: 121,689.4 kWh
+
+ESS                    E(kWh)        P(kW)   C-rate
+----------------------------------------------------
+LFP                 1226.17       235.33    0.192
+VRB                    8.97         1.79    0.200
+H2-FC                  7.25         0.72    0.100
+SC                     1.18        11.83   10.000
+FW                     0.00         0.00    0.000
+Grid                              117.09
+
+GA params: Pop=40, Gen=30
+Total time: 1464.7s (24.4min)

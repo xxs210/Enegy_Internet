@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "region": "Desert",
+      "method": "kmeans",
+      "status": "completed",
+      "lcc": 7553297.043942363,
+      "ler": 0.0,
+      "grid": 349.50084869147975,
+      "time_s": 460.9273715019226,
+      "e_cap": {
+        "LFP_Battery": 121.93705031563957,
+        "VRB_Battery": 853.9485288426511,
+        "H2_FuelCell": 157.21701036656492,
+        "Supercapacitor": 0.0,
+        "Flywheel": 161.1731658384573
+      },
+      "p_cap": {
+        "LFP_Battery": 60.96852515781978,
+        "VRB_Battery": 52.96058379847382,
+        "H2_FuelCell": 15.721701036656492,
+        "Supercapacitor": 151.5700099693082,
+        "Flywheel": 98.34304684747137
+      }
+    },
+    {
+      "region": "Desert",
+      "method": "hierarchical",
+      "status": "completed",
+      "lcc": 1415914.462051305,
+      "ler": 0.0,
+      "grid": 393.158554011011,
+      "time_s": 402.7501883506775,
+      "e_cap": {
+        "LFP_Battery": 69.83417298230393,
+        "VRB_Battery": 112.90295091525452,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 0.5318238085388325,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 34.91708649115196,
+        "VRB_Battery": 22.580590183050905,
+        "H2_FuelCell": 71.3895904459147,
+        "Supercapacitor": 5.318238085388325,
+        "Flywheel": 34.163374301436086
+      }
+    },
+    {
+      "region": "Nordic",
+      "method": "kmeans",
+      "status": "completed",
+      "lcc": 3225114.5334985014,
+      "ler": 0.0,
+      "grid": 273.43799177849337,
+      "time_s": 445.4995050430298,
+      "e_cap": {
+        "LFP_Battery": 0.0,
+        "VRB_Battery": 12.370857569444613,
+        "H2_FuelCell": 96.27426102649014,
+        "Supercapacitor": 0.0,
+        "Flywheel": 180.71909521913028
+      },
+      "p_cap": {
+        "LFP_Battery": 107.03764509779285,
+        "VRB_Battery": 2.4741715138889226,
+        "H2_FuelCell": 9.627426102649014,
+        "Supercapacitor": 34.77545423394433,
+        "Flywheel": 185.56027511979897
+      }
+    },
+    {
+      "region": "Nordic",
+      "method": "hierarchical",
+      "status": "completed",
+      "lcc": 4248171.578465966,
+      "ler": 0.0,
+      "grid": 266.7316867264999,
+      "time_s": 401.92699003219604,
+      "e_cap": {
+        "LFP_Battery": 982.0605280829368,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 54.915797800128175,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 307.93224070219236,
+        "VRB_Battery": 1.0184797922379363,
+        "H2_FuelCell": 251.65509456916675,
+        "Supercapacitor": 200,
+        "Flywheel": 0.0
+      }
+    },
+    {
+      "region": "Monsoon",
+      "method": "kmeans",
+      "status": "completed",
+      "lcc": 4484679.281057177,
+      "ler": 0.0,
+      "grid": 265.52142258356764,
+      "time_s": 424.4994263648987,
+      "e_cap": {
+        "LFP_Battery": 66.68728879237824,
+        "VRB_Battery": 3.9829916128250495,
+        "H2_FuelCell": 613.3158201119938,
+        "Supercapacitor": 39.94404126439267,
+        "Flywheel": 0.0
+      },
+      "p_cap": {
+        "LFP_Battery": 33.34364439618912,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 61.33158201119939,
+        "Supercapacitor": 69.01748455039038,
+        "Flywheel": 190.91584613860928
+      }
+    },
+    {
+      "region": "Monsoon",
+      "method": "hierarchical",
+      "status": "completed",
+      "lcc": 3087388.151423698,
+      "ler": 0.0,
+      "grid": 187.90190129285224,
+      "time_s": 340.35828614234924,
+      "e_cap": {
+        "LFP_Battery": 7.6445016846858564,
+        "VRB_Battery": 0.0,
+        "H2_FuelCell": 0.0,
+        "Supercapacitor": 77.05410543187801,
+        "Flywheel": 25.90295024137783
+      },
+      "p_cap": {
+        "LFP_Battery": 3.8222508423429282,
+        "VRB_Battery": 178.04408949787108,
+        "H2_FuelCell": 236.031003885198,
+        "Supercapacitor": 118.51196334785628,
+        "Flywheel": 129.51475120688914
+      }
+    }
+  ]
+}
