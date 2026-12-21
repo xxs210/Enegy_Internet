@@ -1,0 +1,65 @@
+======================================================================
+层次聚类(Hierarchical) - v3模型优化
+======================================================================
+典型日数量: 3
+权重: {0: 0.4, 1: 0.4, 2: 0.2}
+
+======================================================================
+  Phase3 - Battery Aging: Kaggle_Hierarchical
+  Dynamic Lifespan: True
+======================================================================
+Typical days: 3
+Weights: {0: 0.4, 1: 0.4, 2: 0.2}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=3399.4kWh, Load=9137.1kWh, Gap=5737.7kWh, W=0.400
+  TD1: PV=3755.4kWh, Load=9396.3kWh, Gap=5640.9kWh, W=0.400
+  TD2: PV=3787.1kWh, Load=9653.1kWh, Gap=5865.9kWh, W=0.200
+Pop=20, Gen=15, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 16,452,431,587.66 | Avg: 22,069,978,037.27 | GridMax: 243.3kW | INFEASIBLE | Time: 69.9s
+Gen   1 | Best LCC: 15,889,202,522.05 | Avg: 18,652,014,603.11 | GridMax: 423.3kW | INFEASIBLE | Time: 41.0s
+Gen   2 | Best LCC: 14,527,969,735.67 | Avg: 17,849,373,772.34 | GridMax: 242.1kW | INFEASIBLE | Time: 41.7s
+Gen   3 | Best LCC: 13,625,282,588.35 | Avg: 16,491,651,736.92 | GridMax: 101.1kW | INFEASIBLE | Time: 33.8s
+Gen   4 | Best LCC: 13,097,750,160.62 | Avg: 15,329,804,581.46 | GridMax: 165.3kW | INFEASIBLE | Time: 44.7s
+Gen   5 | Best LCC: 11,765,863,900.23 | Avg: 13,405,964,984.22 | GridMax: 134.6kW | INFEASIBLE | Time: 45.1s
+Gen   6 | Best LCC: 10,188,943,731.72 | Avg: 12,678,374,287.61 | GridMax: 105.2kW | INFEASIBLE | Time: 39.1s
+Gen   7 | Best LCC: 9,368,332,952.35 | Avg: 11,549,516,244.94 | GridMax: 147.6kW | INFEASIBLE | Time: 42.3s
+Gen   8 | Best LCC: 7,399,950,565.28 | Avg: 10,545,856,399.51 | GridMax: 105.2kW | INFEASIBLE | Time: 45.8s
+Gen   9 | Best LCC: 6,296,061,132.42 | Avg: 9,033,835,856.80 | GridMax: 104.7kW | INFEASIBLE | Time: 49.2s
+Gen  10 | Best LCC: 5,881,056,782.91 | Avg: 7,784,078,888.07 | GridMax: 110.0kW | INFEASIBLE | Time: 39.4s
+Gen  11 | Best LCC: 4,171,230,506.49 | Avg: 6,832,399,485.89 | GridMax: 106.9kW | INFEASIBLE | Time: 33.4s
+Gen  12 | Best LCC: 4,171,230,506.49 | Avg: 6,560,483,490.21 | GridMax: 106.9kW | INFEASIBLE | Time: 16.0s
+Gen  13 | Best LCC: 3,949,702,431.87 | Avg: 5,009,064,868.36 | GridMax: 104.7kW | INFEASIBLE | Time: 43.0s
+Gen  14 | Best LCC: 3,949,702,431.87 | Avg: 4,940,032,055.89 | GridMax: 104.7kW | INFEASIBLE | Time: 27.2s
+
+Optimization done! Total time: 611.6s (10.2min)
+
+--- Kaggle_Hierarchical Results (Aging=Dynamic) ---
+LCC: 3,949,702,431.87
+Weighted LER: 5.5386%
+Grid Max: 104.7 kW
+Annual Carbon: 182.5 tCO2
+  LFP: Life=10.0yr, Cycles/yr=164, Repl=2, Discharge/day=2085.2kWh
+  VRB: Life=15.0yr, Cycles/yr=146, Repl=1, Discharge/day=1290.3kWh
+  H2-FC: Life=20.0yr, Cycles/yr=91, Repl=0, Discharge/day=664.7kWh
+  SC: Life=20.0yr, Cycles/yr=180, Repl=0, Discharge/day=104.5kWh
+  FW: Life=20.0yr, Cycles/yr=200, Repl=0, Discharge/day=451.2kWh
+  TD0: LER=5.7406%, Buy=636.9kWh, Sell=26.2kWh, CO2=500.0kg, W=0.400
+  TD1: LER=4.7465%, Buy=636.9kWh, Sell=26.2kWh, CO2=500.0kg, W=0.400
+  TD2: LER=6.7186%, Buy=636.9kWh, Sell=26.2kWh, CO2=500.0kg, W=0.200
+Cost: Inv=46,970,896, OM=416,383, Rep=19,400,722, Res=2,258,350, Run(daily)=518,205.96, Run(lifetime)=3,782,903,500
+Grid: AnnualBuy=232,484.1kWh, AnnualSell=9,557.0kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 6619.65       286.54    0.043       10.0      2
+VRB                 3795.10        70.29    0.019       15.0      1
+H2-FC               2858.86       285.89    0.100       20.0      0
+SC                   216.09        91.68    0.424       20.0      0
+FW                  1029.32       343.79    0.334       20.0      0
+Grid                              104.73
+
+结果已保存: 实验结果_v3\kaggle_validation_results\hierarchical\results.json
+
+运行时间: 621.9秒

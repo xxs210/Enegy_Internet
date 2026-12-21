@@ -1,0 +1,19 @@
+[21:02:53] 联合优化: K-means, Pop=8, Gen=6
+[21:02:53] Creating population...
+[21:02:53] Evaluating 8 individuals...
+[21:02:57]   1/8: LCC=2931.2万
+[21:03:05]   3/8: LCC=2687.9万
+[21:03:16]   6/8: LCC=3016.7万
+[21:03:44] Gen   1: Best=1933.4万, Time=50s
+[21:04:00] Gen   2: Best=1716.2万, Time=66s
+[21:04:42] Gen   4: Best=1716.2万, Time=108s
+[21:05:15] Gen   6: Best=1650.9万, Time=142s
+[21:05:15] Done! Time=141.9s
+[21:05:15] Best LCC: 1650.87万
+[21:05:15]   LFP_Battery: E=2521.6kWh, P=266.2kW
+[21:05:15]   VRB_Battery: E=622.7kWh, P=500.0kW
+[21:05:15]   H2_FuelCell: E=360.8kWh, P=289.1kW
+[21:05:15]   Supercapacitor: E=91.0kWh, P=17.6kW
+[21:05:15]   Flywheel: E=637.1kWh, P=0.0kW
+[21:05:15]   Grid: P=175.9kW
+[21:05:15] Saved: results_joint_k-means/joint_result.json

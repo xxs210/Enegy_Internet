@@ -1,0 +1,19 @@
+[21:00:12] 联合优化: Hierarchical, Pop=8, Gen=6
+[21:00:12] Creating population...
+[21:00:12] Evaluating 8 individuals...
+[21:00:17]   1/8: LCC=2282.0万
+[21:00:26]   3/8: LCC=2315.0万
+[21:00:38]   6/8: LCC=2753.7万
+[21:01:06] Gen   1: Best=1843.9万, Time=54s
+[21:01:25] Gen   2: Best=1843.9万, Time=73s
+[21:02:20] Gen   4: Best=1790.0万, Time=128s
+[21:02:53] Gen   6: Best=1702.3万, Time=162s
+[21:02:53] Done! Time=161.8s
+[21:02:53] Best LCC: 1702.30万
+[21:02:53]   LFP_Battery: E=181.9kWh, P=339.1kW
+[21:02:53]   VRB_Battery: E=127.9kWh, P=120.1kW
+[21:02:53]   H2_FuelCell: E=2665.6kWh, P=293.3kW
+[21:02:53]   Supercapacitor: E=203.4kWh, P=79.4kW
+[21:02:53]   Flywheel: E=16.3kWh, P=361.0kW
+[21:02:53]   Grid: P=374.9kW
+[21:02:53] Saved: results_joint_hierarchical/joint_result.json

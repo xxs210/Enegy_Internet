@@ -1,0 +1,45 @@
+Method: Real_Data_Hierarchical
+Phase: 3 (Battery Aging)
+Aging Model: Dynamic Lifespan
+Carbon Budget Daily: 500 kgCO2
+Carbon Tax Rate: 0.05 yuan/kgCO2
+Emission Factor: 0.785 kgCO2/kWh
+Typical days: 3
+Weights: {0: 0.29620253164556964, 1: 0.002531645569620253, 2: 0.7012658227848101}
+
+Best LCC: 5,368,282.70
+Weighted LER: 0.0000%
+Grid Max: 268.4 kW
+Annual Carbon: 112.3 tCO2
+
+  LFP: Life=10.0yr, Cycles/yr=198, Repl=2, Discharge/day=520.0kWh
+  H2-FC: Life=20.0yr, Cycles/yr=101, Repl=0, Discharge/day=8.5kWh
+  SC: Life=20.0yr, Cycles/yr=865, Repl=0, Discharge/day=83.2kWh
+  FW: Life=20.0yr, Cycles/yr=465, Repl=0, Discharge/day=43.0kWh
+
+  TD0: LER=0.0000%, Buy=592.8kWh, Sell=67.1kWh, CO2=465.4kg, W=0.296
+  TD1: LER=0.0000%, Buy=340.6kWh, Sell=535.1kWh, CO2=267.3kg, W=0.003
+  TD2: LER=0.0000%, Buy=307.3kWh, Sell=583.9kWh, CO2=241.2kg, W=0.701
+
+Cost breakdown:
+  Investment: 2,825,743
+  O&M: 211,647
+  Replacement: 2,161,772
+  Residual: 59,865
+  Running(daily): 31.37
+  Running(lifetime): 228,986
+  Grid Annual Buy: 143,058.3 kWh
+  Grid Annual Sell: 157,196.0 kWh
+  Annual Carbon: 112.3 tCO2
+
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 1371.04       334.52    0.244       10.0      2
+VRB                    0.00        28.13    0.000       15.0      1
+H2-FC                 32.86         3.29    0.100       20.0      0
+SC                    35.82       120.19    3.355       20.0      0
+FW                    42.16        50.47    1.197       20.0      0
+Grid                              268.38
+
+GA params: Pop=20, Gen=15
+Total time: 581.3s (9.7min)

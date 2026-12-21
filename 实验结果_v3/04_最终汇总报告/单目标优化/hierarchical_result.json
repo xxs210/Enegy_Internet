@@ -1,0 +1,32 @@
+{
+  "clustering": "Hierarchical",
+  "lcc": 4891684.003925785,
+  "ler": 0.0,
+  "ess_config": {
+    "LFP_Battery": {
+      "energy_capacity_kwh": 1269.4984998571,
+      "power_capacity_kw": 361.2752715200893
+    },
+    "VRB_Battery": {
+      "energy_capacity_kwh": 81.02822971753159,
+      "power_capacity_kw": 461.254024051686
+    },
+    "H2_FuelCell": {
+      "energy_capacity_kwh": 0.20080990779378738,
+      "power_capacity_kw": 168.22206306270772
+    },
+    "Supercapacitor": {
+      "energy_capacity_kwh": 0.0,
+      "power_capacity_kw": 79.5412676497337
+    },
+    "Flywheel": {
+      "energy_capacity_kwh": 0.0,
+      "power_capacity_kw": 24.02476239783926
+    }
+  },
+  "grid_capacity_kw": 354.9445315957333,
+  "runtime": 1272.7340416908264,
+  "population_size": 30,
+  "generations": 25,
+  "timestamp": "2026-04-24T16:55:28.798738"
+}

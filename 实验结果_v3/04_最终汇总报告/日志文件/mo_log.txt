@@ -1,0 +1,41 @@
+[20:47:22] NSGA-II Multi-Objective: DBSCAN
+[20:47:22] Objectives: LCC (min), LER (min)
+[20:47:22] Pop=20, Gen=15
+[20:47:23]   TD0: PV=0.0kWh, Load=1596.4kWh, W=0.008
+[20:47:23]   TD1: PV=233.9kWh, Load=1594.3kWh, W=0.008
+[20:47:23]   TD2: PV=536.6kWh, Load=1590.4kWh, W=0.008
+[20:47:23]   TD3: PV=1152.4kWh, Load=1586.8kWh, W=0.976
+[20:47:23] Creating population...
+[20:47:23] Evaluating initial population (20 individu[20:47:50][20:49:33] Gen   9: Pareto=1, Time=465s
+[20:50:20] Done! Time=512.0s, Pareto size=1
+[20:50:20]   #1: LCC=1111.6万, LER=0.000000, Grid=117kW
+[20:50:20] Saved: results_mo_dbscan/mo_result.json
+=0.0000
+[20:48:58]   20/20: LCC_norm=3.13, LER_norm=0.0000
+[20:49:40] Gen   1: Pareto size=1, Elapsed=138s (2.3min)
+[20:51:30] Gen   3: Pareto size=2, Elapsed=247s (4.1min)
+[20:55:12] Gen   6: Pareto size=1, Elapsed=470s (7.8min)
+[20:58:18] Gen   9: Pareto size=1, Elapsed=656s (10.9min)
+[21:01:10] Gen  12: Pareto size=2, Elapsed=828s (13.8min)
+[21:04:02] Gen  15: Pareto size=9, Elapsed=1000s (16.7min)
+[21:04:02] 
+Optimization done! Total: 999.7s (16.7min)
+[21:04:02] Final Pareto front size: 9
+[21:04:02] 
+======================================================================
+[21:04:02] Pareto Front Solutions:
+[21:04:02] ======================================================================
+[21:04:02] #    LCC(万元)         LER             Config                        
+[21:04:02] ----------------------------------------------------------------------
+[21:04:02] 1    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 2    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 3    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 4    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 5    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 6    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 7    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 8    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 9    843.55          0.000000        LFP=2939/401, Grid=248        
+[21:04:02] 
+Result saved: results_mo_dbscan/mo_result.json
+[21:04:02] End: 2026-04-24 21:04:02

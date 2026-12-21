@@ -1,0 +1,15 @@
+[20:35:09] NSGA-II: Hierarchical, Pop=10, Gen=8
+[20:35:09] Creating population...
+[20:35:09] Evaluating 10 individuals...
+[20:35:13]   1/10: LCC=2875.2万, LER=0.000000
+[20:35:28]   5/10: LCC=3197.8万, LER=0.000000
+[20:35:47]   10/10: LCC=3237.1万, LER=0.000000
+[20:36:15] Gen   1: Pareto=1, Time=66s
+[20:36:31] Gen   2: Pareto=1, Time=82s
+[20:37:23] Gen   4: Pareto=2, Time=135s
+[20:38:16] Gen   6: Pareto=8, Time=187s
+[20:39:08] Gen   8: Pareto=1, Time=240s
+[20:39:08] Done! Time=239.6s, Pareto size=1
+[20:39:08]   #1: LCC=1023.1万, LER=0.000000, Grid=44kW
+[20:39:08] Saved: results_mo_hierarchical/mo_result.json
+ult.json

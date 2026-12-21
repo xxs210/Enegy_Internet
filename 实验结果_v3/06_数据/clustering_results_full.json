@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "n_days_total": 395,
+    "time_step_hours": 0.25,
+    "points_per_day": 96,
+    "date_range": [
+      "2022-08-01",
+      "2023-08-31"
+    ],
+    "pv_peak_kw": 218.6,
+    "generated_at": "2026-05-15 15:43:37"
+  },
+  "daily_energy_stats": {
+    "min_kwh": 0.0,
+    "p5_kwh": 270.7,
+    "p25_kwh": 813.3,
+    "median_kwh": 1221.6,
+    "p75_kwh": 1444.9,
+    "p95_kwh": 1642.4,
+    "max_kwh": 1715.1,
+    "mean_kwh": 1109.7
+  },
+  "kmeans": {
+    "params": {
+      "n_clusters": 3,
+      "random_state": 42
+    },
+    "silhouette_score": 0.2944,
+    "time_seconds": 2.39,
+    "clusters": {
+      "0": {
+        "original_index": 0,
+        "size": 111,
+        "weight": 0.281013,
+        "mean_daily_energy_kwh": 538.5,
+        "min_daily_energy_kwh": 0.0,
+        "max_daily_energy_kwh": 936.2,
+        "n_dates": 111,
+        "sample_dates": [
+          "2022-08-07",
+          "2022-08-18",
+          "2022-08-21",
+          "2022-08-22",
+          "2022-08-29"
+        ]
+      },
+      "1": {
+        "original_index": 2,
+        "size": 174,
+        "weight": 0.440506,
+        "mean_daily_energy_kwh": 1295.9,
+        "min_daily_energy_kwh": 858.6,
+        "max_daily_energy_kwh": 1671.8,
+        "n_dates": 174,
+        "sample_dates": [
+          "2022-08-04",
+          "2022-08-14",
+          "2022-08-19",
+          "2022-08-24",
+          "2022-08-25"
+        ]
+      },
+      "2": {
+        "original_index": 1,
+        "size": 110,
+        "weight": 0.278481,
+        "mean_daily_energy_kwh": 1391.8,
+        "min_daily_energy_kwh": 800.9,
+        "max_daily_energy_kwh": 1715.1,
+        "n_dates": 110,
+        "sample_dates": [
+          "2022-08-01",
+          "2022-08-02",
+          "2022-08-03",
+          "2022-08-05",
+          "2022-08-06"
+        ]
+      }
+    }
+  },
+  "hierarchical": {
+    "params": {
+      "n_clusters": 3,
+      "linkage": "ward"
+    },
+    "silhouette_score": 0.3018,
+    "time_seconds": 0.01,
+    "clusters": {
+      "0": {
+        "original_index": 1,
+        "size": 104,
+        "weight": 0.263291,
+        "mean_daily_energy_kwh": 524.9,
+        "min_daily_energy_kwh": 0.0,
+        "max_daily_energy_kwh": 1034.8,
+        "n_dates": 104,
+        "sample_dates": [
+          "2022-08-07",
+          "2022-08-18",
+          "2022-08-21",
+          "2022-08-22",
+          "2022-08-29"
+        ]
+      },
+      "1": {
+        "original_index": 0,
+        "size": 290,
+        "weight": 0.734177,
+        "mean_daily_energy_kwh": 1318.7,
+        "min_daily_energy_kwh": 695.0,
+        "max_daily_energy_kwh": 1715.1,
+        "n_dates": 290,
+        "sample_dates": [
+          "2022-08-01",
+          "2022-08-02",
+          "2022-08-03",
+          "2022-08-04",
+          "2022-08-05"
+        ]
+      },
+      "2": {
+        "original_index": 2,
+        "size": 1,
+        "weight": 0.002532,
+        "mean_daily_energy_kwh": 1333.1,
+        "min_daily_energy_kwh": 1333.1,
+        "max_daily_energy_kwh": 1333.1,
+        "n_dates": 1,
+        "sample_dates": [
+          "2023-08-22"
+        ]
+      }
+    }
+  },
+  "dbscan": {
+    "params": {
+      "eps": 1.0,
+      "min_samples": 3
+    },
+    "pca_explained_variance": [
+      0.5932,
+      0.1653,
+      0.151
+    ],
+    "pca_total_variance": 0.9095,
+    "silhouette_score_ex_noise": 0.064,
+    "n_noise_points": 18,
+    "time_seconds": 0.05,
+    "clusters": {
+      "0": {
+        "original_index": 2,
+        "size": 3,
+        "weight": 0.007958,
+        "mean_daily_energy_kwh": 0.0,
+        "min_daily_energy_kwh": 0.0,
+        "max_daily_energy_kwh": 0.0,
+        "n_dates": 3,
+        "sample_dates": [
+          "2022-12-14",
+          "2022-12-15",
+          "2022-12-16"
+        ]
+      },
+      "1": {
+        "original_index": 3,
+        "size": 3,
+        "weight": 0.007958,
+        "mean_daily_energy_kwh": 233.9,
+        "min_daily_energy_kwh": 148.4,
+        "max_daily_energy_kwh": 290.2,
+        "n_dates": 3,
+        "sample_dates": [
+          "2023-04-29",
+          "2023-06-27",
+          "2023-07-14"
+        ]
+      },
+      "2": {
+        "original_index": 1,
+        "size": 3,
+        "weight": 0.007958,
+        "mean_daily_energy_kwh": 536.6,
+        "min_daily_energy_kwh": 424.8,
+        "max_daily_energy_kwh": 637.1,
+        "n_dates": 3,
+        "sample_dates": [
+          "2022-09-04",
+          "2022-09-06",
+          "2023-04-19"
+        ]
+      },
+      "3": {
+        "original_index": 0,
+        "size": 368,
+        "weight": 0.976127,
+        "mean_daily_energy_kwh": 1156.8,
+        "min_daily_energy_kwh": 94.6,
+        "max_daily_energy_kwh": 1715.1,
+        "n_dates": 368,
+        "sample_dates": [
+          "2022-08-01",
+          "2022-08-02",
+          "2022-08-03",
+          "2022-08-04",
+          "2022-08-05"
+        ]
+      }
+    }
+  },
+  "comparison_summary": {
+    "kmeans": {
+      "n_clusters": 3,
+      "weights": {
+        "0": 0.2810126582278481,
+        "1": 0.27848101265822783,
+        "2": 0.44050632911392407
+      },
+      "mean_daily_energy": {
+        "0": 538.5,
+        "1": 1391.8,
+        "2": 1295.9
+      },
+      "silhouette": 0.2944
+    },
+    "hierarchical": {
+      "n_clusters": 3,
+      "weights": {
+        "0": 0.7341772151898734,
+        "1": 0.26329113924050634,
+        "2": 0.002531645569620253
+      },
+      "mean_daily_energy": {
+        "0": 1318.7,
+        "1": 524.9,
+        "2": 1333.1
+      },
+      "silhouette": 0.3018
+    },
+    "dbscan": {
+      "n_clusters": 4,
+      "weights": {
+        "0": 0.9761273209549072,
+        "1": 0.007957559681697613,
+        "2": 0.007957559681697613,
+        "3": 0.007957559681697613
+      },
+      "mean_daily_energy": {
+        "0": 1156.8,
+        "1": 536.6,
+        "2": 0.0,
+        "3": 233.9
+      },
+      "silhouette": 0.064
+    }
+  }
+}

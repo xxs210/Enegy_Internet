@@ -1,0 +1,3 @@
+Gen   0 | Best LCC: 25,121,598.04 | Avg: 25,824,501.16 | GridMax: 197.8kW | OK | Time: 17.9s
+Gen   1 | Best LCC: 25,121,598.04 | Avg: 25,493,045.06 | GridMax: 197.8kW | OK | Time: 0.0s
+Gen   2 | Best LCC: 25,121,598.04 | Avg: 25,271,519.15 | GridMax: 197.8kW | OK | Time: 0.0s

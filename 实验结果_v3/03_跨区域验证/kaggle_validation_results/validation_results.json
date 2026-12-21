@@ -1,0 +1,17 @@
+{
+  "run_timestamp": "2026-04-24 11:54:15",
+  "data_source": "multi-source-renewable-energy-distribution-dataset",
+  "solver_params": {
+    "population_size": 20,
+    "generations": 15,
+    "carbon_budget_daily": 500,
+    "use_dynamic_lifespan": true
+  },
+  "best_solution": {
+    "fitness": 0.0,
+    "lcc": 9336728501.813082,
+    "ler": 0.0
+  },
+  "ess_configurations": {},
+  "runtime_seconds": 682.618396282196
+}

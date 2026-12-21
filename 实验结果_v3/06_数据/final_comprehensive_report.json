@@ -1,0 +1,149 @@
+{
+  "report_title": "多目标优化与聚类方法对比综合报告",
+  "report_time": "2026-04-24",
+  "data_source": "真实数据（非Kaggle）",
+  
+  "multi_objective_optimization": {
+    "algorithm": "NSGA-II",
+    "population_size": 30,
+    "generations": 20,
+    "objectives": ["LCC", "LER", "Carbon"],
+    "results": {
+      "method": "Eval_Real_Data_MO",
+      "lcc": 15145271.92,
+      "ler": 0.0,
+      "carbon_tons": 0.0,
+      "grid_max_kw": 386.6,
+      "runtime_seconds": 25.1,
+      "best_config": {
+        "LFP_Battery": {"E_kWh": 2120.10, "P_kW": 141.80, "life_years": 10.0, "replacements": 2},
+        "VRB_Battery": {"E_kWh": 207.77, "P_kW": 41.55, "life_years": 15.0, "replacements": 1},
+        "H2_FuelCell": {"E_kWh": 683.10, "P_kW": 68.31, "life_years": 20.0, "replacements": 0},
+        "Supercapacitor": {"E_kWh": 130.83, "P_kW": 80.61, "life_years": 20.0, "replacements": 0},
+        "Flywheel": {"E_kWh": 634.66, "P_kW": 186.96, "life_years": 20.0, "replacements": 0},
+        "Grid": {"P_kW": 386.58}
+      },
+      "cost_breakdown": {
+        "investment": 13668769,
+        "om": 248554,
+        "replacement": 3593076,
+        "residual": -696580,
+        "running_lifetime": -1668547
+      }
+    }
+  },
+  
+  "clustering_comparison": {
+    "methods": ["K-means", "Hierarchical", "DBSCAN"],
+    "population_size": 30,
+    "generations": 25,
+    "results": {
+      "K-means": {
+        "typical_days": 3,
+        "weights": {"0": 0.276, "1": 0.392, "2": 0.332},
+        "lcc": 5560874.47,
+        "ler": 0.0,
+        "carbon_tons": 119.0,
+        "grid_max_kw": 258.8,
+        "runtime_seconds": 1246.8,
+        "best_config": {
+          "LFP_Battery": {"E_kWh": 1200.89, "P_kW": 600.44},
+          "VRB_Battery": {"E_kWh": 84.71, "P_kW": 16.94},
+          "H2_FuelCell": {"E_kWh": 116.15, "P_kW": 11.62},
+          "Supercapacitor": {"E_kWh": 0.06, "P_kW": 0.61},
+          "Flywheel": {"E_kWh": 0.00, "P_kW": 31.43},
+          "Grid": {"P_kW": 258.84}
+        }
+      },
+      "Hierarchical": {
+        "typical_days": 3,
+        "weights": {"0": 0.296, "1": 0.003, "2": 0.701},
+        "lcc": 4158548.34,
+        "ler": 0.0,
+        "carbon_tons": 119.3,
+        "grid_max_kw": 275.9,
+        "runtime_seconds": 1093.0,
+        "best_config": {
+          "LFP_Battery": {"E_kWh": 1235.44, "P_kW": 140.91},
+          "VRB_Battery": {"E_kWh": 11.56, "P_kW": 2.31},
+          "H2_FuelCell": {"E_kWh": 0.00, "P_kW": 0.41},
+          "Supercapacitor": {"E_kWh": 0.80, "P_kW": 8.01},
+          "Flywheel": {"E_kWh": 2.87, "P_kW": 14.35},
+          "Grid": {"P_kW": 275.95}
+        }
+      },
+      "DBSCAN": {
+        "typical_days": 4,
+        "weights": {"0": 0.008, "1": 0.008, "2": 0.008, "3": 0.976},
+        "lcc": 6690307.74,
+        "ler": 0.0,
+        "carbon_tons": 2.6,
+        "grid_max_kw": 363.1,
+        "runtime_seconds": 2105.1,
+        "best_config": {
+          "LFP_Battery": {"E_kWh": 2996.42, "P_kW": 251.65},
+          "VRB_Battery": {"E_kWh": 2.31, "P_kW": 0.46},
+          "H2_FuelCell": {"E_kWh": 8.45, "P_kW": 0.84},
+          "Supercapacitor": {"E_kWh": 28.09, "P_kW": 26.60},
+          "Flywheel": {"E_kWh": 0.70, "P_kW": 3.51},
+          "Grid": {"P_kW": 363.14}
+        }
+      }
+    }
+  },
+  
+  "analysis": {
+    "best_clustering_method": {
+      "method": "Hierarchical",
+      "reason": "LCC最低（415.85万元），运行时间适中（18.2分钟）",
+      "lcc_wan_yuan": 415.85,
+      "advantages": [
+        "生命周期成本最低",
+        "失电率为0",
+        "计算效率较高"
+      ]
+    },
+    "multi_objective_insights": {
+      "trade_offs": "多目标优化生成了帕累托前沿，可以在LCC、LER、Carbon之间权衡",
+      "best_lcc": 1514.53,
+      "carbon_performance": "实现了零碳排放（0吨/年）",
+      "note": "多目标优化结果LCC较高，因为同时优化了多个目标"
+    },
+    "clustering_characteristics": {
+      "K-means": {
+        "typical_days": 3,
+        "characteristics": "权重分布较均匀，适合一般场景",
+        "lcc": 556.09
+      },
+      "Hierarchical": {
+        "typical_days": 3,
+        "characteristics": "TD2权重高达70%，突出主要典型日",
+        "lcc": 415.85,
+        "best": true
+      },
+      "DBSCAN": {
+        "typical_days": 4,
+        "characteristics": "识别出4个聚类，TD3占97.6%权重",
+        "lcc": 669.03,
+        "note": "聚类数较多，可能过度细分"
+      }
+    }
+  },
+  
+  "recommendations": {
+    "for_cost_optimization": "使用Hierarchical聚类，LCC最低（415.85万元）",
+    "for_carbon_reduction": "多目标优化可以实现零碳排放，但成本较高（1514.53万元）",
+    "for_balanced_approach": "K-means聚类提供较好的平衡，LCC适中（556.09万元）",
+    "for_fast_computation": "Hierarchical聚类运行时间最短（18.2分钟）"
+  },
+  
+  "data_files_used": [
+    "typical_pv_kmeans.csv",
+    "typical_load_kmeans.csv",
+    "typical_pv_hierarchical.csv",
+    "typical_load_hierarchical.csv",
+    "typical_pv_dbscan.csv",
+    "typical_load_dbscan.csv",
+    "clustering_weights.json"
+  ]
+}

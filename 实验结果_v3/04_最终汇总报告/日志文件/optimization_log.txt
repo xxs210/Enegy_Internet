@@ -1,0 +1,34 @@
+[17:33:27] GA Optimization: DBSCAN
+[17:33:27] Pop=30, Gen=25
+[17:33:27]   TD0: PV=0.0kWh, Load=1596.4kWh, W=0.008
+[17:33:27]   TD1: PV=233.9kWh, Load=1594.3kWh, W=0.008
+[17:33:27]   TD2: PV=536.6kWh, Load=1590.4kWh, W=0.008
+[17:33:27]   TD3: PV=1152.4kWh, Load=1586.8kWh, W=0.976
+[17:33:27] Creating population...
+[17:33:27] Evaluating 30 individuals...
+[17:33:33]   1/30: LCC=30,507,255
+[17:33:56]   5/30: LCC=25,474,934
+[17:34:24]   10/30: LCC=14,697,014
+[17:34:52]   15/30: LCC=17,273,749
+[17:35:20]   20/30: LCC=21,905,186
+[17:35:49]   25/30: LCC=23,361,604
+[17:36:17]   30/30: LCC=15,874,921
+[17:36:17] Gen 0: Best LCC=14,697,014
+[17:38:12] Gen   1: Best LCC=14,028,790, Elapsed=286s (4.8min)
+[17:44:36] Gen   5: Best LCC=10,693,657, Elapsed=669s (11.2min)
+[17:53:45] Gen  10: Best LCC=9,551,785, Elapsed=1219s (20.3min)
+[18:02:50] Gen  15: Best LCC=8,384,102, Elapsed=1763s (29.4min)
+[18:12:39] Gen  20: Best LCC=7,465,263, Elapsed=2352s (39.2min)
+[18:22:33] Gen  25: Best LCC=7,262,386, Elapsed=2946s (49.1min)
+[18:22:33] Optimization done! Total: 2946.0s (49.1min)
+[18:22:33] Best LCC: 7,262,385.83
+[18:22:33] Configuration:
+[18:22:33]   LFP_Battery: E=3010.1kWh, P=503.5kW
+[18:22:33]   VRB_Battery: E=47.2kWh, P=482.4kW
+[18:22:33]   H2_FuelCell: E=8.6kWh, P=662.8kW
+[18:22:33]   Supercapacitor: E=0.0kWh, P=67.8kW
+[18:22:33]   Flywheel: E=8.7kWh, P=204.4kW
+[18:22:33]   Grid: 452.3kW
+[18:22:37] LER: 0.000000
+[18:22:37] Result saved: results_ga_dbscan/result.json
+[18:22:37] End: 2026-04-24 18:22:37

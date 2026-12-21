@@ -1,0 +1,33 @@
+[16:34:14] GA Optimization: Hierarchical
+[16:34:14] Pop=30, Gen=25
+[16:34:14]   TD0: PV=568.9kWh, Load=1588.2kWh, W=0.296
+[16:34:14]   TD1: PV=1272.6kWh, Load=1589.6kWh, W=0.003
+[16:34:14]   TD2: PV=1331.3kWh, Load=1586.6kWh, W=0.701
+[16:34:14] Creating population...
+[16:34:14] Evaluating 30 individuals...
+[16:34:19]   1/30: LCC=18,172,806
+[16:34:37]   5/30: LCC=32,132,643
+[16:34:58]   10/30: LCC=29,228,423
+[16:35:21]   15/30: LCC=39,456,094
+[16:35:42]   20/30: LCC=32,777,779
+[16:36:05]   25/30: LCC=22,462,839
+[16:36:27]   30/30: LCC=18,140,556
+[16:36:27] Gen 0: Best LCC=14,502,713
+[16:38:02] Gen   1: Best LCC=12,132,310, Elapsed=228s (3.8min)
+[16:42:13] Gen   5: Best LCC=7,714,847, Elapsed=480s (8.0min)
+[16:45:10] Gen  10: Best LCC=6,733,245, Elapsed=656s (10.9min)
+[16:48:06] Gen  15: Best LCC=5,445,994, Elapsed=832s (13.9min)
+[16:51:25] Gen  20: Best LCC=5,124,154, Elapsed=1032s (17.2min)
+[16:55:26] Gen  25: Best LCC=4,891,684, Elapsed=1273s (21.2min)
+[16:55:26] Optimization done! Total: 1272.7s (21.2min)
+[16:55:26] Best LCC: 4,891,684.00
+[16:55:26] Configuration:
+[16:55:26]   LFP_Battery: E=1269.5kWh, P=361.3kW
+[16:55:26]   VRB_Battery: E=81.0kWh, P=461.3kW
+[16:55:26]   H2_FuelCell: E=0.2kWh, P=168.2kW
+[16:55:26]   Supercapacitor: E=0.0kWh, P=79.5kW
+[16:55:26]   Flywheel: E=0.0kWh, P=24.0kW
+[16:55:26]   Grid: 354.9kW
+[16:55:28] LER: 0.000000
+[16:55:28] Result saved: results_ga_hierarchical/result.json
+[16:55:28] End: 2026-04-24 16:55:28

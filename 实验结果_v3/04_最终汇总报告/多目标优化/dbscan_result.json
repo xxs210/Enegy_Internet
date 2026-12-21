@@ -1,0 +1,294 @@
+{
+  "clustering": "DBSCAN",
+  "mode": "multi_objective_nsga2",
+  "objectives": [
+    "LCC",
+    "LER"
+  ],
+  "pareto_front_size": 9,
+  "pareto_solutions": [
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.26372060493304
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176017,
+          "power_capacity_kw": 225.25209686809643
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.26372060493304
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176017,
+          "power_capacity_kw": 225.25209686809643
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.26372060493304
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176017,
+          "power_capacity_kw": 225.2520968680964
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.263720604933
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176018,
+          "power_capacity_kw": 225.25209686809643
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.263720604933
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176018,
+          "power_capacity_kw": 225.25209686809643
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.26372060493304
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 239.86185490619255
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176017,
+          "power_capacity_kw": 181.37085163637482
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.3669235093767
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756477
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.26372060493304
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176017,
+          "power_capacity_kw": 225.25209686809643
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.3669235093767
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756477
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.26372060493304
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.40681927176017,
+          "power_capacity_kw": 225.25209686809643
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    },
+    {
+      "lcc": 8435538.577389121,
+      "ler": 0.0,
+      "ess_config": {
+        "LFP_Battery": {
+          "energy_capacity_kwh": 2939.0554778582573,
+          "power_capacity_kw": 401.263720604933
+        },
+        "VRB_Battery": {
+          "energy_capacity_kwh": 54.32173953710998,
+          "power_capacity_kw": 242.97488518978076
+        },
+        "H2_FuelCell": {
+          "energy_capacity_kwh": 52.406819271760185,
+          "power_capacity_kw": 225.2520968680964
+        },
+        "Supercapacitor": {
+          "energy_capacity_kwh": 0.0,
+          "power_capacity_kw": 96.36692350937672
+        },
+        "Flywheel": {
+          "energy_capacity_kwh": 165.31808260670624,
+          "power_capacity_kw": 104.97436090756479
+        }
+      },
+      "grid_capacity_kw": 248.4393995035748,
+      "objectives": [
+        0.8435538577389121,
+        0.0
+      ]
+    }
+  ],
+  "population_size": 20,
+  "generations": 15,
+  "runtime": 999.7195286750793,
+  "timestamp": "2026-04-24T21:04:02.729635"
+}

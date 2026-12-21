@@ -1,0 +1,148 @@
+{
+  "description": "多场景配置文件 - 支持不同气候带和季节的联合优化",
+  "version": "1.0",
+  "scenarios": [
+    {
+      "name": "Monsoon",
+      "description": "季风气候 - 高湿度，中等辐照，降水集中在夏季",
+      "climate_type": "tropical_monsoon",
+      "pv_csv": "kaggle_test/Monsoon_hierarchical/typical_pv.csv",
+      "load_csv": "kaggle_test/Monsoon_hierarchical/typical_load.csv",
+      "weights": {
+        "0": 0.4,
+        "1": 0.4,
+        "2": 0.2
+      },
+      "scenario_weight": 0.25,
+      "season": "all",
+      "characteristics": {
+        "avg_solar_irradiance": "medium",
+        "humidity": "high",
+        "temperature_variation": "low"
+      }
+    },
+    {
+      "name": "Nordic",
+      "description": "北欧气候 - 低辐照，大温差，冬季漫长",
+      "climate_type": "continental_nordic",
+      "pv_csv": "kaggle_test/Nordic_hierarchical/typical_pv.csv",
+      "load_csv": "kaggle_test/Nordic_hierarchical/typical_load.csv",
+      "weights": {
+        "0": 0.4,
+        "1": 0.4,
+        "2": 0.2
+      },
+      "scenario_weight": 0.25,
+      "season": "all",
+      "characteristics": {
+        "avg_solar_irradiance": "low",
+        "humidity": "medium",
+        "temperature_variation": "high"
+      }
+    },
+    {
+      "name": "Desert",
+      "description": "沙漠气候 - 高辐照，昼夜温差大，降水稀少",
+      "climate_type": "arid_desert",
+      "pv_csv": "kaggle_test/Desert_hierarchical/typical_pv.csv",
+      "load_csv": "kaggle_test/Desert_hierarchical/typical_load.csv",
+      "weights": {
+        "0": 0.4,
+        "1": 0.4,
+        "2": 0.2
+      },
+      "scenario_weight": 0.25,
+      "season": "all",
+      "characteristics": {
+        "avg_solar_irradiance": "high",
+        "humidity": "low",
+        "temperature_variation": "very_high"
+      }
+    },
+    {
+      "name": "Temperate",
+      "description": "温带气候 - 四季分明，辐照适中",
+      "climate_type": "temperate",
+      "pv_csv": "typical_pv_hierarchical.csv",
+      "load_csv": "typical_load_hierarchical.csv",
+      "weights": {
+        "0": 0.4,
+        "1": 0.4,
+        "2": 0.2
+      },
+      "scenario_weight": 0.25,
+      "season": "all",
+      "characteristics": {
+        "avg_solar_irradiance": "medium",
+        "humidity": "medium",
+        "temperature_variation": "medium"
+      }
+    }
+  ],
+  "seasonal_scenarios": [
+    {
+      "name": "Spring",
+      "description": "春季 - 辐照逐渐增加，负荷适中",
+      "base_scenario": "Temperate",
+      "season": "spring",
+      "pv_scale_factor": 0.8,
+      "load_scale_factor": 0.9,
+      "scenario_weight": 0.25
+    },
+    {
+      "name": "Summer",
+      "description": "夏季 - 高辐照，高负荷（空调）",
+      "base_scenario": "Temperate",
+      "season": "summer",
+      "pv_scale_factor": 1.2,
+      "load_scale_factor": 1.3,
+      "scenario_weight": 0.25
+    },
+    {
+      "name": "Autumn",
+      "description": "秋季 - 辐照逐渐减少，负荷适中",
+      "base_scenario": "Temperate",
+      "season": "autumn",
+      "pv_scale_factor": 0.9,
+      "load_scale_factor": 0.85,
+      "scenario_weight": 0.25
+    },
+    {
+      "name": "Winter",
+      "description": "冬季 - 低辐照，高负荷（供暖）",
+      "base_scenario": "Temperate",
+      "season": "winter",
+      "pv_scale_factor": 0.6,
+      "load_scale_factor": 1.4,
+      "scenario_weight": 0.25
+    }
+  ],
+  "extreme_scenarios": [
+    {
+      "name": "Extreme_Hot",
+      "description": "极端高温 - 极高负荷，设备效率下降",
+      "base_scenario": "Desert",
+      "temperature": 45,
+      "load_increase": 0.5,
+      "efficiency_degradation": 0.1,
+      "scenario_weight": 0.1
+    },
+    {
+      "name": "Extreme_Cold",
+      "description": "极端低温 - 极高负荷，电池性能下降",
+      "base_scenario": "Nordic",
+      "temperature": -30,
+      "load_increase": 0.8,
+      "battery_capacity_degradation": 0.2,
+      "scenario_weight": 0.1
+    },
+    {
+      "name": "Low_Solar_Week",
+      "description": "连续阴天 - 极低光伏出力",
+      "base_scenario": "Monsoon",
+      "pv_reduction": 0.7,
+      "duration_days": 7,
+      "scenario_weight": 0.1
+    }
+  ]
+}

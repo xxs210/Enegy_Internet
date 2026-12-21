@@ -1,0 +1,15 @@
+[20:39:08] NSGA-II: K-means, Pop=10, Gen=8
+[20:39:08] Creating population...
+[20:39:08] Evaluating 10 individuals...
+[20:39:12]   1/10: LCC=1681.0万, LER=0.000000
+[20:39:25]   5/10: LCC=2726.2万, LER=0.000000
+[20:39:42]   10/10: LCC=1687.0万, LER=0.000000
+[20:40:07] Gen   1: Pareto=1, Time=59s
+[20:40:30] Gen   2: Pareto=2, Time=82s
+[20:41:16] Gen   4: Pareto=5, Time=128s
+[20:41:50] Gen   6: Pareto=1, Time=162s
+[20:42:26] Gen   8: Pareto=1, Time=197s
+[20:42:26] Done! Time=197.3s, Pareto size=1
+[20:42:26]   #1: LCC=1174.6万, LER=0.000000, Grid=104kW
+[20:42:26] Saved: results_mo_k-means/mo_result.json
+lt.json

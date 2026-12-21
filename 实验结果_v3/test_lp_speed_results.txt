@@ -1,4 +1,0 @@
-NoCB: avg=1.047s, max=1.646s, total=20.9s
-CB=800: avg=1.033s, max=1.121s, total=20.7s
-CB=500: avg=1.039s, max=1.133s, total=20.8s
-CB=300: avg=1.022s, max=1.086s, total=20.4s

@@ -1,0 +1,102 @@
+======================================================================
+Kaggle Multi-Source数据集验证v3模型
+======================================================================
+
+[1/5] 检查数据文件...
+  光伏数据: 实验结果_v3\kaggle_validation_data\typical_pv_kmeans.csv
+  负载数据: 实验结果_v3\kaggle_validation_data\typical_load_kmeans.csv
+  权重文件: 实验结果_v3\kaggle_validation_data\clustering_weights.json
+
+[2/5] 加载数据...
+  典型日数量: 3
+  每天时间点数: 96
+  典型日权重: ['0.450', '0.350', '0.200']
+  光伏出力范围: 81.88 ~ 224.71 kW
+  负载需求范围: 228.91 ~ 531.84 kW
+
+[3/5] 配置求解器参数...
+  种群大小: 20
+  迭代代数: 15
+  每日碳预算: 500 kgCO2
+  动态寿命模型: True
+
+[4/5] 运行双层优化...
+  这可能需要一些时间，请耐心等待...
+----------------------------------------------------------------------
+
+======================================================================
+  Phase3 - Battery Aging: Kaggle_K-means
+  Dynamic Lifespan: True
+======================================================================
+Typical days: 3
+Weights: {0: 0.45, 1: 0.35, 2: 0.2}
+Carbon budget: 500.0 kgCO2/day
+Carbon tax: 0.05 yuan/kgCO2
+Aging model: Linear throughput degradation
+  TD0: PV=3698.3kWh, Load=9405.1kWh, Gap=5706.8kWh, W=0.450
+  TD1: PV=3610.1kWh, Load=9237.2kWh, Gap=5627.0kWh, W=0.350
+  TD2: PV=3457.9kWh, Load=9393.5kWh, Gap=5935.5kWh, W=0.200
+Pop=20, Gen=15, Cx=0.7, Mut=0.3
+Starting GA optimization with battery aging...
+Gen   0 | Best LCC: 14,837,143,626.90 | Avg: 21,504,243,714.66 | GridMax: 254.0kW | INFEASIBLE | Time: 70.2s
+Gen   1 | Best LCC: 12,342,130,319.92 | Avg: 18,922,900,742.00 | GridMax: 230.1kW | INFEASIBLE | Time: 25.9s
+Gen   2 | Best LCC: 12,342,130,319.92 | Avg: 15,348,900,165.78 | GridMax: 230.1kW | INFEASIBLE | Time: 36.5s
+Gen   3 | Best LCC: 10,807,570,282.23 | Avg: 14,329,086,258.80 | GridMax: 238.9kW | INFEASIBLE | Time: 50.3s
+Gen   4 | Best LCC: 10,223,836,643.56 | Avg: 12,560,793,004.67 | GridMax: 230.8kW | INFEASIBLE | Time: 42.2s
+Gen   5 | Best LCC: 9,680,613,820.29 | Avg: 11,475,590,052.96 | GridMax: 369.9kW | INFEASIBLE | Time: 45.8s
+Gen   6 | Best LCC: 9,680,613,820.29 | Avg: 11,047,472,313.40 | GridMax: 369.9kW | INFEASIBLE | Time: 47.2s
+Gen   7 | Best LCC: 9,499,162,147.38 | Avg: 10,469,167,479.67 | GridMax: 296.3kW | INFEASIBLE | Time: 31.7s
+Gen   8 | Best LCC: 9,499,162,147.38 | Avg: 10,059,134,412.26 | GridMax: 296.3kW | INFEASIBLE | Time: 34.7s
+Gen   9 | Best LCC: 8,909,987,945.63 | Avg: 9,875,716,708.68 | GridMax: 369.9kW | INFEASIBLE | Time: 35.3s
+Gen  10 | Best LCC: 8,909,987,945.63 | Avg: 9,354,464,776.04 | GridMax: 369.9kW | INFEASIBLE | Time: 44.6s
+Gen  11 | Best LCC: 8,909,987,945.63 | Avg: 9,262,725,233.55 | GridMax: 369.9kW | INFEASIBLE | Time: 36.2s
+Gen  12 | Best LCC: 7,977,017,208.17 | Avg: 9,128,334,613.48 | GridMax: 333.7kW | INFEASIBLE | Time: 42.3s
+Gen  13 | Best LCC: 7,852,010,033.96 | Avg: 8,919,965,813.78 | GridMax: 316.1kW | INFEASIBLE | Time: 39.2s
+Gen  14 | Best LCC: 7,653,374,765.77 | Avg: 8,445,119,242.16 | GridMax: 342.8kW | INFEASIBLE | Time: 45.1s
+
+Optimization done! Total time: 627.1s (10.5min)
+
+--- Kaggle_K-means Results (Aging=Dynamic) ---
+LCC: 7,653,374,765.77
+Weighted LER: 10.9781%
+Grid Max: 342.8 kW
+Annual Carbon: 182.5 tCO2
+  LFP: Life=10.0yr, Cycles/yr=164, Repl=2, Discharge/day=2181.5kWh
+  VRB: Life=15.0yr, Cycles/yr=156, Repl=1, Discharge/day=747.8kWh
+  H2-FC: Life=20.0yr, Cycles/yr=99, Repl=0, Discharge/day=755.0kWh
+  SC: Life=20.0yr, Cycles/yr=198, Repl=0, Discharge/day=161.8kWh
+  FW: Life=20.0yr, Cycles/yr=174, Repl=0, Discharge/day=301.0kWh
+  TD0: LER=10.7971%, Buy=636.9kWh, Sell=85.7kWh, CO2=500.0kg, W=0.450
+  TD1: LER=9.9638%, Buy=636.9kWh, Sell=85.7kWh, CO2=500.0kg, W=0.350
+  TD2: LER=13.1604%, Buy=636.9kWh, Sell=85.7kWh, CO2=500.0kg, W=0.200
+Cost: Inv=40,075,690, OM=396,805, Rep=15,499,106, Res=1,781,414, Run(daily)=1,026,602.13, Run(lifetime)=7,494,195,529
+Grid: AnnualBuy=232,484.1kWh, AnnualSell=31,279.5kWh
+ESS                    E(kWh)        P(kW)   C-rate   Life(yr)   Repl
+--------------------------------------------------------------------
+LFP                 6925.38       504.37    0.073       10.0      2
+VRB                 2058.80       191.13    0.093       15.0      1
+H2-FC               2995.36       299.54    0.100       20.0      0
+SC                   303.75        81.53    0.268       20.0      0
+FW                   787.87        69.44    0.088       20.0      0
+Grid                              342.79
+----------------------------------------------------------------------
+  优化完成!
+
+[5/5] 保存结果...
+  结果已保存: 实验结果_v3\kaggle_validation_results\validation_results_full.json
+
+======================================================================
+优化结果摘要
+======================================================================
+最佳适应度: 0.0000
+生命周期成本(LCC): 7653374765.77 万元
+失电率(LER): 0.0000
+运行时间: 636.1 秒
+
+储能优化配置:
+
+======================================================================
+验证运行完成!
+日志文件: 实验结果_v3\kaggle_validation_results\validation_run_full.log
+结果文件: 实验结果_v3\kaggle_validation_results\validation_results_full.json
+======================================================================

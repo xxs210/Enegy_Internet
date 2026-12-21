@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "raw_days": 396,
+    "raw_points_per_day": 96,
+    "daily_energy_mean_kwh": 4427.78630050505,
+    "daily_energy_std_kwh": 1694.8059982181887,
+    "daily_energy_range_kwh": [
+      0.0,
+      6860.48
+    ],
+    "generated_at": "2026-07-01 11:21:46"
+  },
+  "zscore_sweep": [
+    {
+      "z_threshold": 2.0,
+      "n_night_clamped": 753,
+      "n_daytime_interpolated": 463,
+      "n_total_modified": 1216,
+      "n_affected_days": 201,
+      "n_over_capacity": 0
+    },
+    {
+      "z_threshold": 2.5,
+      "n_night_clamped": 635,
+      "n_daytime_interpolated": 20,
+      "n_total_modified": 655,
+      "n_affected_days": 160,
+      "n_over_capacity": 0
+    },
+    {
+      "z_threshold": 3.0,
+      "n_night_clamped": 526,
+      "n_daytime_interpolated": 12,
+      "n_total_modified": 538,
+      "n_affected_days": 140,
+      "n_over_capacity": 0
+    },
+    {
+      "z_threshold": 3.5,
+      "n_night_clamped": 431,
+      "n_daytime_interpolated": 4,
+      "n_total_modified": 435,
+      "n_affected_days": 127,
+      "n_over_capacity": 0
+    },
+    {
+      "z_threshold": 4.0,
+      "n_night_clamped": 329,
+      "n_daytime_interpolated": 3,
+      "n_total_modified": 332,
+      "n_affected_days": 106,
+      "n_over_capacity": 0
+    },
+    {
+      "z_threshold": 4.5,
+      "n_night_clamped": 264,
+      "n_daytime_interpolated": 1,
+      "n_total_modified": 265,
+      "n_affected_days": 96,
+      "n_over_capacity": 0
+    },
+    {
+      "z_threshold": 5.0,
+      "n_night_clamped": 205,
+      "n_daytime_interpolated": 1,
+      "n_total_modified": 206,
+      "n_affected_days": 85,
+      "n_over_capacity": 0
+    }
+  ],
+  "sigma_sweep": [
+    {
+      "sigma_multiplier": 1.5,
+      "n_days_removed": 42,
+      "n_days_kept": 354,
+      "removal_ratio": 0.10606060606060606
+    },
+    {
+      "sigma_multiplier": 2.0,
+      "n_days_removed": 16,
+      "n_days_kept": 380,
+      "removal_ratio": 0.04040404040404041
+    },
+    {
+      "sigma_multiplier": 2.5,
+      "n_days_removed": 4,
+      "n_days_kept": 392,
+      "removal_ratio": 0.010101010101010102
+    },
+    {
+      "sigma_multiplier": 3.0,
+      "n_days_removed": 0,
+      "n_days_kept": 396,
+      "removal_ratio": 0.0
+    },
+    {
+      "sigma_multiplier": 3.5,
+      "n_days_removed": 0,
+      "n_days_kept": 396,
+      "removal_ratio": 0.0
+    },
+    {
+      "sigma_multiplier": 4.0,
+      "n_days_removed": 0,
+      "n_days_kept": 396,
+      "removal_ratio": 0.0
+    }
+  ],
+  "granularity_comparison": {
+    "zscore_point_level": {
+      "n_days_affected": 106
+    },
+    "3sigma_day_level": {
+      "n_days_removed": 0
+    },
+    "z_only_caught": 106,
+    "both_caught": 0,
+    "example_day": {
+      "date": "2022-08-01",
+      "daily_energy_kwh": 4925.35,
+      "z_score_of_day": 0.29358150727461246,
+      "n_night_outliers": 2,
+      "n_daytime_outliers": 0,
+      "why_3sigma_missed": "日总能量 4925.4 kWh 在 4427.8±5084.4 范围内，3σ 整日保留；但夜间 2 个点 Z>4.0 异常，Z-score 点级检测到"
+    }
+  }
+}

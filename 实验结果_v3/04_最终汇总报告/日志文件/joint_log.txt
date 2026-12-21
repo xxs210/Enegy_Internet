@@ -1,0 +1,32 @@
+[21:05:15] 联合优化: DBSCAN, Pop=8, Gen=6
+[21:05:15] Creating population...
+[21:05:15] Evaluating 8 individuals...
+[21:05:21]   1/8: LCC=3564.5万
+[21:05:33]   3/8: LCC=2724.0万
+[21:05:49]   6/8: LCC=2604.4万
+[21:06:42] Gen   1: Best=1809.7万, Time=86s
+[21:07:14] Gen   2: Best=1809.7万, Time=118s
+[21:08:15] Gen   4: Best=1460.0万, Time=180s
+[21:09:27] Gen   6: Best=1460.0万, Time=252s
+[21:09:27] Done! Time=252.1s
+[21:09:27] Best LCC: 1459.96万
+[21:09:27]   LFP_Battery: E=2553.4kWh, P=381.4kW
+[21:09:27]   VRB_Battery: E=326.0kWh, P=56.6kW
+[21:09:27]   H2_FuelCell: E=322.0kWh, P=464.8kW
+[21:09:27]   Supercapacitor: E=226.3kWh, P=174.2kW
+[21:09:27]   Flywheel: E=330.9kWh, P=387.3kW
+[21:09:27]   Grid: P=40[21:10:37] Gen   6: Best LCC=1091.4万, Elapsed=384s
+[21:11:57] Gen   9: Best LCC=912.4万, Elapsed=464s
+[21:12:29] 
+Optimization done! Total: 496.1s (8.3min)
+[21:12:29] 
+最优配置:
+[21:12:29]   LCC: 905.57万元
+[21:12:29]   LFP_Battery: E=3139.2kWh, P=516.3kW
+[21:12:29]   VRB_Battery: E=27.7kWh, P=26.3kW
+[21:12:29]   H2_FuelCell: E=258.0kWh, P=451.2kW
+[21:12:29]   Flywheel: E=33.0kWh, P=217.1kW
+[21:12:29]   Grid: P=443.4kW
+[21:12:29] 
+Result saved: results_joint_dbscan/joint_result.json
+[21:12:29] End: 2026-04-24 21:12:29

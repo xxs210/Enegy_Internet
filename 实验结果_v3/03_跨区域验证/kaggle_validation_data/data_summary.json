@@ -1,0 +1,23 @@
+{
+  "source": "multi-source-renewable-energy-distribution-dataset",
+  "original_rows": 500,
+  "resampled_rows": 1997,
+  "n_days": 20,
+  "n_timepoints_per_day": 96,
+  "n_typical_days": 3,
+  "typical_day_weights": [
+    0.45,
+    0.35,
+    0.2
+  ],
+  "pv_power_range": {
+    "min": 0.0,
+    "max": 300.0,
+    "mean": 150.2957048009433
+  },
+  "load_range": {
+    "min": -46.93169508398307,
+    "max": 774.7772930206525,
+    "mean": 387.37540428947966
+  }
+}

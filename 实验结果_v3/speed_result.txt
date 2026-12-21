@@ -1,4 +1,0 @@
-Template cache: 50 solves: 23.74s (475ms/solve)
-Est 40pop*30gen*3td=3600: 28.5min
-Est 12 scenarios: 5.7hours
-Cache keys: [(('LFP_Battery', 'VRB_Battery', 'H2_FuelCell'), False), (('LFP_Battery', 'VRB_Battery', 'H2_FuelCell'), True)]

@@ -1,0 +1,10 @@
+{
+  "method": "hierarchical",
+  "run_timestamp": "2026-04-24 12:13:38",
+  "best_solution": {
+    "fitness": 0.0,
+    "lcc": 3949702431.8701982,
+    "ler": 0.0
+  },
+  "runtime_seconds": 621.882894039154
+}
